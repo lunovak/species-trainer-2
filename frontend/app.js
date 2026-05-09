@@ -37,7 +37,7 @@ const testProgress     = document.getElementById('test-progress');
 const testQuestion     = document.getElementById('test-question');
 const testResults      = document.getElementById('test-results');
 const testScore        = document.getElementById('test-score');
-const testErrorsTbody  = document.querySelector('#test-errors tbody');
+const resultCards      = document.getElementById('result-cards');
 const btnRetry         = document.getElementById('btn-retry');
 const testEmpty        = document.getElementById('test-empty');
 
@@ -229,19 +229,45 @@ function showTestResults() {
   testResults.classList.remove('hidden');
 
   const total = testAnswers.length;
-  const correct = testAnswers.filter(x => x.correct).length;
-  const pct = Math.round((correct / total) * 100);
-  testScore.textContent = `${correct} / ${total}  (${pct} %)`;
+  const correctCount = testAnswers.filter(x => x.correct).length;
+  const pct = Math.round((correctCount / total) * 100);
+  testScore.textContent = `${correctCount} / ${total}  (${pct} %)`;
 
-  testErrorsTbody.innerHTML = '';
+  resultCards.innerHTML = '';
   testAnswers.forEach(({ item, userAnswer, correct }) => {
-    const tr = document.createElement('tr');
-    tr.innerHTML = `
-      <td>${escHtml(item.nameCs)}${item.nameLatin ? `<br><span class="latin">${escHtml(item.nameLatin)}</span>` : ''}</td>
-      <td>${escHtml(userAnswer)}</td>
-      <td class="${correct ? 'correct' : 'wrong'}">${correct ? '✓' : '✗'}</td>
+    const card = document.createElement('div');
+    card.className = `result-card ${correct ? 'result-correct' : 'result-wrong'}`;
+
+    const img = item.imageUrl
+      ? `<img class="result-thumb" src="${escHtml(item.imageUrl)}" alt="${escHtml(item.nameCs)}" loading="lazy" />`
+      : '';
+
+    const summary = item.summary
+      ? `<p class="result-summary">${escHtml(item.summary)}</p>`
+      : '';
+
+    const wikiBtn = item.wikipediaUrl
+      ? `<a class="result-wiki-btn" href="${escHtml(item.wikipediaUrl)}" target="_blank" rel="noopener noreferrer">Otevřít Wikipedii</a>`
+      : '';
+
+    card.innerHTML = `
+      ${img}
+      <div class="result-body">
+        <div class="result-verdict ${correct ? 'correct' : 'wrong'}">${correct ? '✓ Správně' : '✗ Chybně'}</div>
+        <div class="result-names">
+          <span class="result-label">Správně:</span>
+          <strong>${escHtml(item.nameCs)}</strong>
+          ${item.nameLatin ? `<span class="latin">${escHtml(item.nameLatin)}</span>` : ''}
+        </div>
+        ${correct ? '' : `<div class="result-user">
+          <span class="result-label">Tvoje odpověď:</span>
+          <span class="wrong-text">${escHtml(userAnswer)}</span>
+        </div>`}
+        ${summary}
+        ${wikiBtn}
+      </div>
     `;
-    testErrorsTbody.appendChild(tr);
+    resultCards.appendChild(card);
   });
 }
 
