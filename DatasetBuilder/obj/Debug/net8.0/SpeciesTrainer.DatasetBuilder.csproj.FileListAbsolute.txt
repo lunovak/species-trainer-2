@@ -12,3 +12,4 @@ C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net
 C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.pdb
 C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.genruntimeconfig.cache
 C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\ref\SpeciesTrainer.DatasetBuilder.dll
+c:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.sourcelink.json

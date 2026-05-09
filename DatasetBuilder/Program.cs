@@ -21,7 +21,7 @@ var items = InputParser.Parse(inputFile);
 Console.WriteLine($"Found {items.Count} organisms.");
 
 using var httpClient = new HttpClient();
-httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("SpeciesTrainer/1.0 (educational tool)");
+httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("SpeciesTrainer/1.0 (personal educational project; contact: ludekn@seznam.cz)");
 
 var wikidata = new WikidataClient(httpClient);
 
@@ -38,7 +38,7 @@ for (int i = 0; i < items.Count; i++)
     item.Status = imageUrl != null ? "ok" : (wikidataId != null ? "missing" : "missing");
 
     // Be polite to the API
-    await Task.Delay(200);
+    await Task.Delay(3000);
 }
 
 var outputPath = "dataset.json";
