@@ -1,167 +1,317 @@
-KAPRAĎOROSTY
-hasivka orličí
-jelení jazyk celolistý
-kapraď samec
-osladič obecný
-parožnatka
-papratka samičí
-přeslička
-sleziník červený
-sleziník routička
+CHVOSTOSKOCI
+chvostoskok
+podurka
 
-MECHOROSTY
-dvouhrotec
-měřík
-kostrbatec
-ploník
-rašeliník
+HMYZ S PROMĚNOU NEDOKONALOU
+jepice
+vážka
+kudlanka nábožná
 
-LIŠEJNÍKY
-dutohlávka větvená
-mapovník
-provazovka
-terčovka bublinatá
-terčovka otrubčitá
+HMYZ S PROMĚNOU DOKONALOU
+blecha
+blešivec
+chrostík
 
-NAHOSEMENNÉ
-blahočet
-araukárie
-borovice vejmutovka
-borovice Banksova
-cedr chilský
-cykas
-cypřiš
-jedle bělokorá
-jinan dvoulaločný
-modřín opadavý
-smrk ztepilý
+MOTÝLI
+martináč hrušňový
+otakárek fenyklový
+bělásek zelný
 
-KRYTOSEMENNÉ BYLINY
-agáve
-ananasovník
-banánovník
-bavlník
-brambořík
-bromélie
-citlivka stydlivá
-dobromysl
-oregano
-dymnivka dutá
-filodendron
-helikonie
-jmelí bílé
-kaktus
-kardamovník
-konvalinka vonná
-kostřava
-křivatec žlutý
-kukuřice
-kurkumovník
-kyčelnice cibulkonosná
-láčkovky
-levandule
-levandule korunkatá
-lichořeřišnice větší
-majoránka
-mateřídouška
-modřenec
-monstera
-mučenka
-ochmet
-orchideje tořiče
-orchideje můrovník
-orsej jarní
-plicník lékařský
-podražec obrovský
-podražec stromovitý
-podzemnice olejná
-protea
-pryšec statný
-raflézie
-réva vinná
-rosnatka okrouhlolistá
-rotan rákosovitý
-rozmarýna
-sasanka hajní
-sasanka pryskyřníkovitá
-skočec obecný
-suchopýr pochvatý
-šalvěj
-šicha
-tabák
-třtinovník cukrový
-tučnice
-vachta trojlistá
-vanilovník plocholistý
-zázvorovník
+VŠEKAZI
+termiti
+všekaz domácí
 
-KRYTOSEMENNÉ DŘEVINY
-akácie
-baobab
-bez hroznatý
-blahovičník
-eukalyptus
-brusnice borůvka
-brusnice brusinka
-bříza bělokorá
-buk lesní
-cisty
-citroník
-dalbergie černá
-dřezovec
-dub cesmínovitý
-dub červený
-dub kermesový
-dub korkový
-durian
-dvojkřídláč
-fíkovník
-habr obecný
-hruškovec přelahodný
-chinovník
-chlebovník pravý
-javor babyka
-javor cukrový
-javor klen
-javor mléč
-jerlín japonský
-jeřáb ptačí
-juvie ztepilá
-kakaovník
-karambola
-kaučukovník
-kávovník
-kolenovník
-kolíkovník
-kořenovník
-ledvinovník západní
-lípa
-líska
-lýkovec vonný
-maliník
-mangovník
-marhaník granátový
-myrta
-oleandr
-olivovník
-olše
-ostružiník moruška
-palma olejná
-papája
-pavlovnie
-pelyněk kalifornský
-pepřovník
-planika
-rambutan
-rohovník
-rotan rákosový
-růže šípková
-šácholan
-magnolie
-topol osika
-trnovník akát
-liliovník tulipánokvětý
-vavřín vznešený
-vlnovec pětimužný
-vlochyně
-vrba
+PAVOUKOVCI
+sekáč
+sklípkan
+štír císařský
+
+STONOŽKOVCI
+mnohonožka zemní
+svinule
+
+MĚKKÝŠI
+plzák
+slimák
+suchomilka
+
+KROUŽKOVCI
+pijavka
+žížala
+
+PAVOUKOVCI
+klíště obecné
+pavouci
+roztoči
+sametka rudá
+štíři
+
+STONOŽKOVCI
+stonoha páskovaná
+stonožka
+
+
+POLOKŘÍDLÍ
+cikáda
+křísi
+mšice
+ploštice ruměnice
+ploštice zákeřnice
+svítilka surinamská
+
+STRAŠILKY
+strašilka
+
+ŠKVOŘI
+škvor
+
+ŠVÁBI
+šváb
+
+ROVNOKŘÍDLÍ
+kobylka
+saranče
+
+BLANOKŘÍDLÍ
+mravenec legionář
+mravenec střihač
+pilatka
+pilořitka
+sršeň obecná
+včely
+
+VŠEKAZI
+termiti
+všekaz
+
+BROUCI
+drabčík
+goliáš obrovský
+hrobařík
+chrobák
+kožojed
+kovařík
+krasec
+kvapník
+lesák
+mandelinka
+mrchožrout
+mršník
+nosatec
+nosorožík
+potemník
+slunéčko sedmitečné
+střevlík
+svižník larva
+tesařík
+tesařík alpský
+titán obrovský
+vruboun
+zlatohlávek
+
+MOTÝLI
+babočka bodláková
+babočka morfo
+bělásek
+obaleč
+obaleč housenka
+ptakokřídlec
+
+DVOUKŘÍDLÍ
+bzučivka
+komár
+komár anofeles
+masařka
+moucha tse-tse
+pestřenka
+
+OBRATLOVCI
+
+RYBY
+lezec obojživelný
+stříkoun
+
+OBOJŽIVELNÍCI
+listovnice
+mlok skvrnitý
+pralesnička
+rohatka ozdobná
+ropucha obecná
+ropucha obrovská
+rosněnka
+rosnička zelená
+veleskokan goliáší
+
+PLAZI
+blavor žlutý
+bojga ularburong
+dráček létavý
+gekoni
+chameleoni
+ještěrka perlová
+krajta mřížkovaná
+leguán
+šírohlavec ještěrčí
+užovka levhartí
+užovka obojková
+užovka stromová
+varan komodský
+zmije gabunská
+zmije obecná
+zmije růžkatá
+želva zelenavá
+
+PTÁCI
+ara hyacintový
+bažant paví
+brhlík lesní
+budníček menší
+čáp černý
+datel černý
+dvojzoborožec nosorožčí
+hoacin
+hohol severní
+holub doupňák
+holub hřivnáč
+holub nádherný
+hýl obecný
+jeřábek lesní
+jestřáb lesní
+kakadu černý
+káně lesní
+kasuár přilbový
+kolibříci
+krahujec obecný
+křivka
+kukačka obecná
+kvesal chocholatý
+labuť zpěvná
+lejsek šedý
+loriové
+lyrochvost nádherný
+nesyt africký
+orel bělohlavý
+orel opičí
+orel skalní
+orlovec říční
+ořešník
+páv
+pěnice
+pěnkava obecná
+poštolka obecná
+puštík obecný
+puštík vousatý
+skřivan
+sojka obecná
+sovice krahujová
+strakapoud
+sýkory
+tetřev hlušec
+trogon
+ťuhýk
+tukan
+včelojed lesní
+vodouš
+vranucha
+výr velký
+výr viržinský
+žako šedý
+žluna
+
+SAVCI
+baribal
+binturong
+bobr
+čikarí červený
+čipmank
+delfín
+dikobraz obecný
+fosa
+gibon
+gorila horská
+gorila nížinná
+gueréza
+hraboš
+hranostaj
+hulman
+chápan
+jaguár
+jezevec lesní
+kahau nosatý
+kaloni
+kapustňák
+klokánek krysí
+kočka rybářská
+kočkodan
+kolonok
+komba
+kosman
+koza bezoárová
+králík divoký
+krysa obrovská
+kuna lesní
+langur
+lemur
+lenochod
+listonos
+liška obecná
+los
+lumík
+makak červenolící
+maki tlustoocasý
+medovec vačnatý
+medvěd brýlatý
+medvěd hnědý brtník
+myšice
+mýval severní
+nártoun
+netopýři
+norník
+ocelot
+okapi
+orangutan
+outloň
+pardál levhart obláčkový
+plch velký
+plch zahradní
+plšík lískový
+prase divoké
+psík mývalovitý
+rejsek
+rosomák
+rys ostrovid
+rys pardálový
+iberský
+skunk pruhovaný
+slon indický
+slon pralesní
+sob karelský
+sobol
+srnec obecný
+stromoví klokani
+šakal obecný
+šimpanz
+tamarín
+tygr
+upír obecný
+vačice
+vakomyš tlustoocasá
+vakoveverka
+veverka obecná
+veverka popelavá
+sika
+lvíček
+vlk obecný
+wapiti
+zubr
+
+HOUBY
+hřib dubový
+kozák křemenáč
+muchomůrka červená
+muchomůrka zelená
+outkovka
+pstřeň dubový
+smrž
+troudnatec kopytovitý
+troudnatec pásovaný
