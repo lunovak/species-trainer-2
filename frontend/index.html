@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Species Trainer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Species Trainer</h1>
+    <nav>
+      <button id="btn-flashcards" class="nav-btn active" aria-pressed="true">Flashcards</button>
+      <button id="btn-test" class="nav-btn" aria-pressed="false">Test</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Controls bar -->
+    <div id="controls">
+      <label for="category-filter">Kategorie:</label>
+      <select id="category-filter" aria-label="Filtr kategorie">
+        <option value="">Všechny</option>
+      </select>
+    </div>
+
+    <!-- FLASHCARDS MODE -->
+    <section id="mode-flashcards" class="mode active" aria-label="Flashcards režim">
+      <div id="flashcard">
+        <div id="fc-image-wrap">
+          <img id="fc-image" src="" alt="Organismus" />
+        </div>
+        <div id="fc-answer" class="hidden">
+          <p id="fc-name-cs"></p>
+          <p id="fc-name-latin" class="latin"></p>
+        </div>
+        <div id="fc-buttons">
+          <button id="btn-show-answer">Ukázat odpověď</button>
+          <button id="btn-next-fc" class="hidden">Další →</button>
+        </div>
+        <p id="fc-progress" class="progress"></p>
+      </div>
+      <p id="fc-empty" class="hidden">Žádné organismy v této kategorii.</p>
+    </section>
+
+    <!-- TEST MODE -->
+    <section id="mode-test" class="mode hidden" aria-label="Testovací režim">
+
+      <!-- In-progress -->
+      <div id="test-question">
+        <div id="test-image-wrap">
+          <img id="test-image" src="" alt="Organismus" />
+        </div>
+        <form id="test-form" autocomplete="off">
+          <label for="test-input">Název organismu:</label>
+          <input id="test-input" type="text" placeholder="Napiš název…" autocomplete="off" autocorrect="off" spellcheck="false" />
+          <button type="submit">Potvrdit</button>
+        </form>
+        <p id="test-progress" class="progress"></p>
+      </div>
+
+      <!-- Results -->
+      <div id="test-results" class="hidden">
+        <h2>Výsledky</h2>
+        <p id="test-score" class="score"></p>
+        <table id="test-errors" aria-label="Přehled odpovědí">
+          <thead>
+            <tr><th>Organismus</th><th>Tvoje odpověď</th><th>Výsledek</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <button id="btn-retry">Zkusit znovu</button>
+      </div>
+
+      <p id="test-empty" class="hidden">Žádné organismy v této kategorii.</p>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

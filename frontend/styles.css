@@ -1,0 +1,192 @@
+/* ── Reset & base ─────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ──────────────────────────────────────────────── */
+header {
+  background: #2c6e49;
+  color: #fff;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+header h1 { font-size: 1.4rem; }
+
+nav { display: flex; gap: 0.5rem; }
+
+.nav-btn {
+  background: transparent;
+  border: 2px solid rgba(255,255,255,0.6);
+  color: #fff;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.15s;
+}
+
+.nav-btn.active,
+.nav-btn:hover {
+  background: rgba(255,255,255,0.2);
+  border-color: #fff;
+}
+
+/* ── Controls bar ────────────────────────────────────────── */
+#controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+#controls label { font-weight: 600; font-size: 0.9rem; }
+
+#category-filter {
+  padding: 0.35rem 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* ── Main content ────────────────────────────────────────── */
+main { flex: 1; padding: 1.5rem; max-width: 700px; margin: 0 auto; width: 100%; }
+
+.mode.hidden { display: none; }
+
+/* ── Flashcard ───────────────────────────────────────────── */
+#flashcard {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  text-align: center;
+}
+
+#fc-image-wrap, #test-image-wrap {
+  width: 100%;
+  max-height: 340px;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #eee;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#fc-image, #test-image {
+  width: 100%;
+  max-height: 340px;
+  object-fit: contain;
+}
+
+#fc-answer { margin: 1rem 0; }
+
+#fc-name-cs { font-size: 1.4rem; font-weight: 700; }
+
+.latin { font-style: italic; color: #666; margin-top: 0.25rem; }
+
+#fc-buttons { display: flex; gap: 1rem; justify-content: center; margin-top: 1rem; flex-wrap: wrap; }
+
+button {
+  background: #2c6e49;
+  color: #fff;
+  border: none;
+  padding: 0.55rem 1.4rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.15s;
+}
+
+button:hover { background: #235c3c; }
+
+button:disabled { background: #aaa; cursor: not-allowed; }
+
+.hidden { display: none !important; }
+
+.progress {
+  margin-top: 1rem;
+  color: #666;
+  font-size: 0.88rem;
+}
+
+/* ── Test mode ───────────────────────────────────────────── */
+#test-question {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+}
+
+#test-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+#test-form label { font-weight: 600; font-size: 0.95rem; }
+
+#test-input {
+  padding: 0.55rem 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+#test-input:focus { border-color: #2c6e49; }
+
+#test-form button { align-self: flex-start; }
+
+/* ── Results ─────────────────────────────────────────────── */
+#test-results {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+}
+
+#test-results h2 { margin-bottom: 0.75rem; }
+
+.score { font-size: 1.6rem; font-weight: 700; margin-bottom: 1rem; color: #2c6e49; }
+
+#test-errors {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+#test-errors th, #test-errors td {
+  text-align: left;
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid #eee;
+}
+
+#test-errors th { background: #f0f0f0; font-weight: 600; }
+
+.correct { color: #2c6e49; }
+.wrong   { color: #c0392b; }
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 500px) {
+  header { padding: 0.75rem 1rem; }
+  main { padding: 1rem; }
+  .score { font-size: 1.3rem; }
+}
