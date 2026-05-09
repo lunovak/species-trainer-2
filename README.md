@@ -128,7 +128,7 @@ Aplikace je nasazena automaticky při každém push do větve `main`.
 Po úspěšném nasazení bude aplikace dostupná na:
 
 ```
-https://<username>.github.io/<repository>/
+https://lunovak.github.io/species-trainer-2/
 ```
 
 > `dataset.json` musí být součástí složky `frontend/` a commitnutý do repozitáře.
