@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "kyWKNHxjTts=",
+  "dgSpecHash": "c7ED08jghW0=",
   "success": true,
-  "projectFilePath": "c:\\TestProjects\\species-trainer-2\\species-trainer-2\\DatasetBuilder\\SpeciesTrainer.DatasetBuilder.csproj",
+  "projectFilePath": "C:\\TestProjects\\species-trainer-2\\species-trainer-2\\DatasetBuilder\\SpeciesTrainer.DatasetBuilder.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

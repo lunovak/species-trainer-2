@@ -99,6 +99,16 @@ main { flex: 1; padding: 1.5rem; max-width: 700px; margin: 0 auto; width: 100%; 
 
 .latin { font-style: italic; color: #666; margin-top: 0.25rem; }
 
+.summary { font-size: 0.9rem; color: #444; margin-top: 0.6rem; line-height: 1.5; }
+
+.wiki-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #2c6e49;
+  text-decoration: underline;
+}
+
 #fc-buttons { display: flex; gap: 1rem; justify-content: center; margin-top: 1rem; flex-wrap: wrap; }
 
 button {

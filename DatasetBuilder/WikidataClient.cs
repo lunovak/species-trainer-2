@@ -12,7 +12,7 @@ public class WikidataClient
         _http = http;
     }
 
-    public async Task<(string? wikidataId, string? latinName, string? imageUrl)> LookupAsync(string czechName)
+    public async Task<(string? wikidataId, string? latinName, string? imageUrl, string? csWikiTitle)> LookupAsync(string czechName)
     {
         // Step 1: search
         var searchUrl = $"https://www.wikidata.org/w/api.php?action=wbsearchentities&search={Uri.EscapeDataString(czechName)}&language=cs&format=json&origin=*";
@@ -25,17 +25,17 @@ public class WikidataClient
         catch (Exception ex)
         {
             Console.WriteLine($"  [error] search failed for '{czechName}': {ex.Message}");
-            return (null, null, null);
+            return (null, null, null, null);
         }
 
         if (searchDoc == null)
-            return (null, null, null);
+            return (null, null, null, null);
 
         var searchResults = searchDoc.RootElement.GetProperty("search");
         if (searchResults.GetArrayLength() == 0)
         {
             Console.WriteLine($"  [missing] no result for '{czechName}'");
-            return (null, null, null);
+            return (null, null, null, null);
         }
 
         // Step 2: pick best result – prefer exact label match
@@ -59,7 +59,7 @@ public class WikidataClient
         if (bestId == null)
         {
             Console.WriteLine($"  [missing] no valid entity for '{czechName}'");
-            return (null, null, null);
+            return (null, null, null, null);
         }
 
         // Step 3: fetch entity detail
@@ -72,15 +72,15 @@ public class WikidataClient
         catch (Exception ex)
         {
             Console.WriteLine($"  [error] entity detail failed for '{bestId}': {ex.Message}");
-            return (bestId, null, null);
+            return (bestId, null, null, null);
         }
 
         if (detailDoc == null)
-            return (bestId, null, null);
+            return (bestId, null, null, null);
 
         var entities = detailDoc.RootElement.GetProperty("entities");
         if (!entities.TryGetProperty(bestId, out var entity))
-            return (bestId, null, null);
+            return (bestId, null, null, null);
 
         // Latin name: labels.la -> labels.en
         string? latinName = null;
@@ -114,6 +114,14 @@ public class WikidataClient
         if (imageUrl == null)
             Console.WriteLine($"  [missing image] '{czechName}' ({bestId})");
 
-        return (bestId, latinName, imageUrl);
+        // Czech Wikipedia page title via sitelinks
+        string? csWikiTitle = null;
+        if (entity.TryGetProperty("sitelinks", out var sitelinks) &&
+            sitelinks.TryGetProperty("cswiki", out var cswiki))
+        {
+            csWikiTitle = cswiki.GetProperty("title").GetString();
+        }
+
+        return (bestId, latinName, imageUrl, csWikiTitle);
     }
 }

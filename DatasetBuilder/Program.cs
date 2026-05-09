@@ -24,20 +24,29 @@ using var httpClient = new HttpClient();
 httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("SpeciesTrainer/1.0 (personal educational project; contact: ludekn@seznam.cz)");
 
 var wikidata = new WikidataClient(httpClient);
+var wikipedia = new WikipediaClient(httpClient);
 
 for (int i = 0; i < items.Count; i++)
 {
     var item = items[i];
     Console.WriteLine($"[{i + 1}/{items.Count}] {item.NameCs}");
 
-    var (wikidataId, latinName, imageUrl) = await wikidata.LookupAsync(item.NameCs);
+    var (wikidataId, latinName, imageUrl, csWikiTitle) = await wikidata.LookupAsync(item.NameCs);
 
     item.WikidataId = wikidataId;
     item.NameLatin = latinName;
     item.ImageUrl = imageUrl;
     item.Status = imageUrl != null ? "ok" : (wikidataId != null ? "missing" : "missing");
 
-    // Be polite to the API
+    if (csWikiTitle != null)
+    {
+        await Task.Delay(500);
+        var (summary, wikiUrl) = await wikipedia.GetSummaryAsync(csWikiTitle, "cs");
+        item.Summary = summary;
+        item.WikipediaUrl = wikiUrl;
+    }
+
+    // Be polite to the APIs
     await Task.Delay(3000);
 }
 

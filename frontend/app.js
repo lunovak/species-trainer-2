@@ -21,6 +21,8 @@ const fcImage          = document.getElementById('fc-image');
 const fcAnswer         = document.getElementById('fc-answer');
 const fcNameCs         = document.getElementById('fc-name-cs');
 const fcNameLatin      = document.getElementById('fc-name-latin');
+const fcSummary        = document.getElementById('fc-summary');
+const fcWikiLink       = document.getElementById('fc-wiki-link');
 const btnShowAnswer    = document.getElementById('btn-show-answer');
 const btnNextFc        = document.getElementById('btn-next-fc');
 const fcProgress       = document.getElementById('fc-progress');
@@ -153,6 +155,13 @@ function showFlashcard() {
   fcImage.alt = item.nameCs || 'Organismus';
   fcNameCs.textContent = item.nameCs || '';
   fcNameLatin.textContent = item.nameLatin || '';
+  fcSummary.textContent = item.summary || '';
+  if (item.wikipediaUrl) {
+    fcWikiLink.href = item.wikipediaUrl;
+    fcWikiLink.classList.remove('hidden');
+  } else {
+    fcWikiLink.classList.add('hidden');
+  }
   fcAnswer.classList.add('hidden');
   btnShowAnswer.classList.remove('hidden');
   btnNextFc.classList.add('hidden');
