@@ -1,0 +1,17 @@
+SAVCI
+rys ostrovid
+vlk obecný
+los evropský
+medvěd hnědý
+liška obecná
+
+PTÁCI
+orel skalní
+čáp bílý
+výr velký
+ledňáček říční
+
+ROSTLINY
+sasanka hajní
+konvalinka vonná
+kopretina bílá

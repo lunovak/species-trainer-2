@@ -1,0 +1,60 @@
+using System.Net.Http.Json;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using SpeciesTrainer.DatasetBuilder;
+
+if (args.Length == 0)
+{
+    Console.WriteLine("Usage: dotnet run <input.txt>");
+    return 1;
+}
+
+var inputFile = args[0];
+if (!File.Exists(inputFile))
+{
+    Console.WriteLine($"File not found: {inputFile}");
+    return 1;
+}
+
+Console.WriteLine($"Parsing {inputFile}...");
+var items = InputParser.Parse(inputFile);
+Console.WriteLine($"Found {items.Count} organisms.");
+
+using var httpClient = new HttpClient();
+httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("SpeciesTrainer/1.0 (educational tool)");
+
+var wikidata = new WikidataClient(httpClient);
+
+for (int i = 0; i < items.Count; i++)
+{
+    var item = items[i];
+    Console.WriteLine($"[{i + 1}/{items.Count}] {item.NameCs}");
+
+    var (wikidataId, latinName, imageUrl) = await wikidata.LookupAsync(item.NameCs);
+
+    item.WikidataId = wikidataId;
+    item.NameLatin = latinName;
+    item.ImageUrl = imageUrl;
+    item.Status = imageUrl != null ? "ok" : (wikidataId != null ? "missing" : "missing");
+
+    // Be polite to the API
+    await Task.Delay(200);
+}
+
+var outputPath = "dataset.json";
+var jsonOptions = new JsonSerializerOptions
+{
+    WriteIndented = true,
+    PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
+    DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
+};
+
+var json = JsonSerializer.Serialize(items, jsonOptions);
+await File.WriteAllTextAsync(outputPath, json);
+
+Console.WriteLine($"\nDone. Written to {outputPath}");
+Console.WriteLine($"  ok: {items.Count(x => x.Status == "ok")}");
+Console.WriteLine($"  missing: {items.Count(x => x.Status == "missing")}");
+Console.WriteLine($"  ambiguous: {items.Count(x => x.Status == "ambiguous")}");
+
+return 0;

@@ -1,0 +1,14 @@
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\bin\Debug\net8.0\SpeciesTrainer.DatasetBuilder.exe
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\bin\Debug\net8.0\SpeciesTrainer.DatasetBuilder.deps.json
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\bin\Debug\net8.0\SpeciesTrainer.DatasetBuilder.runtimeconfig.json
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\bin\Debug\net8.0\SpeciesTrainer.DatasetBuilder.dll
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\bin\Debug\net8.0\SpeciesTrainer.DatasetBuilder.pdb
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.GeneratedMSBuildEditorConfig.editorconfig
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.AssemblyInfoInputs.cache
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.AssemblyInfo.cs
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.csproj.CoreCompileInputs.cache
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.dll
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\refint\SpeciesTrainer.DatasetBuilder.dll
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.pdb
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\SpeciesTrainer.DatasetBuilder.genruntimeconfig.cache
+C:\TestProjects\species-trainer-2\species-trainer-2\DatasetBuilder\obj\Debug\net8.0\ref\SpeciesTrainer.DatasetBuilder.dll
