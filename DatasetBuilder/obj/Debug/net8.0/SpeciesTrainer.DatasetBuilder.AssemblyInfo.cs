@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SpeciesTrainer.DatasetBuilder")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eee18e5c08b7f51e63c992a345931d6836a184e4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4955daf01bb8e6ddac00f0112e379ff914dcaa86")]
 [assembly: System.Reflection.AssemblyProductAttribute("SpeciesTrainer.DatasetBuilder")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SpeciesTrainer.DatasetBuilder")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

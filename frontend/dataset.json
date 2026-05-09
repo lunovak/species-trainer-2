@@ -5,6 +5,8 @@
     "nameLatin": "Pteridium aquilinum",
     "wikidataId": "Q213548",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pteridium%20aquilinum%20%28subsp.%20aquilinum%29%20sl48.jpg",
+    "summary": "Hasivka orli\u010D\u00ED je kapradina z \u010Deledi hasivkovit\u00FDch. Je to nejvy\u0161\u0161\u00ED kapradina rostouc\u00ED v \u010Cesk\u00E9 republice, m\u016F\u017Ee dos\u00E1hnout v\u00FD\u0161ky a\u017E 2\u00A0a\u00A0p\u016Fl metru.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Hasivka_orli%C4%8D%C3%AD",
     "status": "ok"
   },
   {
@@ -13,6 +15,8 @@
     "nameLatin": "Asplenium scolopendrium",
     "wikidataId": "Q1130272",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asplenium%20scolopendrium.jpg",
+    "summary": "Jelen\u00ED jazyk celolist\u00FD je men\u0161\u00ED druh kapradin z \u010Deledi slezin\u00EDkovit\u00E9 (Aspleniaceae), kter\u00FD je n\u011Bkdy vy\u010Dle\u0148ov\u00E1n jako rod Phyllitis ze \u0161ir\u0161\u00EDho rodu slezin\u00EDk (Asplenium). Jedn\u00E1 se o vz\u00E1cn\u00FD druh kapradin, kter\u00E9 se na \u00FAzem\u00ED \u010Ceska vyskytuj\u00ED pouze v\u00A0oblasti Moravsk\u00E9ho krasu a v Hranick\u00E9 propasti a\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Jelen%C3%AD_jazyk_celolist%C3%BD",
     "status": "ok"
   },
   {
@@ -21,6 +25,8 @@
     "nameLatin": "Dryopteris filix-mas",
     "wikidataId": "Q322994",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/P%C3%B6rtschach%20Winklern%2010.-Oktober-Stra%C3%9Fe%2069%20Echter%20Wurmfarn%2021062024%201142.jpg",
+    "summary": "Kapra\u010F samec je obecn\u011B zn\u00E1m\u00FD druh kapradin z \u010Deledi kapra\u010Fovit\u00E9 (Dryopteridaceae).",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Kapra%C4%8F_samec",
     "status": "ok"
   },
   {
@@ -29,12 +35,16 @@
     "nameLatin": "Polypodium vulgare",
     "wikidataId": "Q743883",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Engels%C3%BC%C3%9F%20HD.JPG",
+    "summary": "Osladi\u010D obecn\u00FD je druh kapradiny z rodu osladi\u010D (Polypodium). Sv\u00E9 jm\u00E9no z\u00EDskal podle nasl\u00E1dle chutnaj\u00EDc\u00EDho oddenku. Jedn\u00E1 se o st\u00E1lezelenou kapradinu.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Osladi%C4%8D_obecn%C3%BD",
     "status": "ok"
   },
   {
     "category": "KAPRA\u010EOROSTY",
     "nameCs": "paro\u017Enatka",
     "wikidataId": "Q12043868",
+    "summary": "Slovo paro\u017Enatka m\u00E1 v\u00EDce v\u00FDznam\u016F:paro\u017Enatky (Charophyta) \u2013 skupina rostlin \u0159azen\u00FDch obvykle mezi zelen\u00E9 \u0159asy\nChara \u2013 zn\u00E1m\u00FD rod paro\u017Enatek, ozna\u010Dovan\u00FD b\u011B\u017En\u011B jako paro\u017Enatka\nparo\u017Enatka (Platycerium) \u2013 rod osladi\u010Dovit\u00FDch kapradin",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Paro%C5%BEnatka_(rozcestn%C3%ADk)",
     "status": "missing"
   },
   {
@@ -43,6 +53,8 @@
     "nameLatin": "Athyrium filix-femina",
     "wikidataId": "Q1345500",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Athyrium%20filix-femina0.jpg",
+    "summary": "Papratka sami\u010D\u00ED je vytrval\u00E1, velmi statn\u00E1 kapradina z \u010Deledi papratkovit\u00FDch (Athyriaceae), n\u011Bkdy p\u011Bstovan\u00E1 jako ozdobn\u00E1 rostlina. Pat\u0159\u00ED mezi nejhojn\u011Bj\u0161\u00ED lesn\u00ED kapradiny. N\u00E1zev t\u00E9to kapradiny poch\u00E1z\u00ED z dob, kdy nebylo nic zn\u00E1mo o rozmno\u017Eov\u00E1n\u00ED kapradin; tento taxon b\u00FDval pova\u017Eov\u00E1n za sami\u010D\u00ED\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Papratka_sami%C4%8D%C3%AD",
     "status": "ok"
   },
   {
@@ -58,6 +70,8 @@
     "nameLatin": "Asplenium trichomanes",
     "wikidataId": "Q902211",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asplenium%20trichomanes%20subsp.%20trichomanes%20001.jpg",
+    "summary": "Slezin\u00EDk \u010Derven\u00FD je kapradina, rostouc\u00ED po cel\u00E9m \u010Desk\u00E9m \u00FAzem\u00ED na r\u016Fzn\u00FDch kamenn\u00FDch podkladech, nap\u0159\u00EDklad ve sp\u00E1r\u00E1ch zd\u00ED, na skal\u00E1ch apod.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Slezin%C3%ADk_%C4%8Derven%C3%BD",
     "status": "ok"
   },
   {
@@ -66,6 +80,8 @@
     "nameLatin": "Asplenium ruta-muraria",
     "wikidataId": "Q1125768",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Asplenium%20ruta%20muraria2.jpg",
+    "summary": "Slezin\u00EDk routi\u010Dka je kapradina vysok\u00E1 3\u201310 cm.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Slezin%C3%ADk_routi%C4%8Dka",
     "status": "ok"
   },
   {
@@ -116,6 +132,8 @@
     "nameLatin": "Rhizocarpon geographicum",
     "wikidataId": "Q1365267",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhizocarpon%20geographicum%20on%20quartz.jpg",
+    "summary": "Mapovn\u00EDk zem\u011Bpisn\u00FD, n\u011Bkdy tak\u00E9 li\u0161ejn\u00EDk zem\u011Bpisn\u00FD, je druh li\u0161ejn\u00EDku z \u010Deledi mapovn\u00EDkovit\u00E9, kter\u00E1 pat\u0159\u00ED do t\u0159\u00EDdy v\u0159eckov\u00FDtrusn\u00E9. Roste v horsk\u00FDch oblastech s n\u00EDzk\u00FDm zne\u010Di\u0161t\u011Bn\u00EDm ovzdu\u0161\u00ED. Ka\u017Ed\u00FD li\u0161ejn\u00EDk je velmi ploch\u00E1 korovit\u00E1 st\u00E9lka \u017Elutozelen\u00E9 barvy, kter\u00E1 je ohrani\u010Den\u00E1 \u010Dern\u00FDm p\u00E1sem v\u00FDtrus\u016F.\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Mapovn%C3%ADk_zem%C4%9Bpisn%C3%BD",
     "status": "ok"
   },
   {
@@ -124,6 +142,8 @@
     "nameLatin": "Usnea",
     "wikidataId": "Q121799",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Usnea%20australis.jpg",
+    "summary": "Provazovka (Usnea), lidov\u011B Krakono\u0161ovy nebo  Fabi\u00E1novy vousy, je rod li\u0161ejn\u00EDk\u016F s charakteristickou prov\u00E1zkovitou st\u00E9lkou z \u010Deledi ter\u010Dovkovit\u00E9, kter\u00E9 rostou p\u0159edev\u0161\u00EDm epifyticky na stromech a p\u0159ipom\u00EDnaj\u00ED \u0161ed\u00E9 \u010Di zelenav\u00E9 vlasy. V \u010Cesku se vyskytuj\u00ED zejm\u00E9na na hor\u00E1ch, r\u016Fzn\u00E9 druhy v\u0161ak rostou po\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Provazovka",
     "status": "ok"
   },
   {
@@ -132,6 +152,8 @@
     "nameLatin": "Hypogymnia physodes",
     "wikidataId": "Q881824",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ter%C4%8Dovka%20bublinat%C3%A1.jpg",
+    "summary": "Ter\u010Dovka bublinat\u00E1 je li\u0161ejn\u00EDk z \u010Deledi ter\u010Dovkovit\u00E9, kter\u00E9 pat\u0159\u00ED do v\u0159eckov\u00FDtrusn\u00FDch hub. Je to jeden z\u00A0nej\u010Dast\u011Bj\u0161\u00EDch li\u0161ejn\u00EDk\u016F v\u00A0\u010Cesku. St\u00E9lka je n\u011Bkolik cm velk\u00E1, lupenit\u00E1, \u0161edav\u00E1 s odst\u00EDny zelen\u00E9 a hn\u011Bd\u00E9. Plodni\u010Dky houby se vytv\u00E1\u0159ej\u00ED jen v\u00FDjime\u010Dn\u011B. Zaj\u00EDmavost\u00ED je, \u017Ee obsahuje olivetol, ten lze\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ter%C4%8Dovka_bublinat%C3%A1",
     "status": "ok"
   },
   {
@@ -145,6 +167,8 @@
     "nameLatin": "Araucaria",
     "wikidataId": "Q157214",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Araucaria%20araucana%20by%20Scott%20Zona%20-%20003.jpg",
+    "summary": "Blaho\u010Det (Araucaria), tak\u00E9 arauk\u00E1rie, je rod st\u00E1lezelen\u00FDch jehli\u010Dnan\u016F z \u010Deledi blaho\u010Detovit\u00FDch.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Blaho%C4%8Det",
     "status": "ok"
   },
   {
@@ -153,6 +177,8 @@
     "nameLatin": "Araucaria",
     "wikidataId": "Q157214",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Araucaria%20araucana%20by%20Scott%20Zona%20-%20003.jpg",
+    "summary": "Blaho\u010Det (Araucaria), tak\u00E9 arauk\u00E1rie, je rod st\u00E1lezelen\u00FDch jehli\u010Dnan\u016F z \u010Deledi blaho\u010Detovit\u00FDch.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Blaho%C4%8Det",
     "status": "ok"
   },
   {
@@ -169,6 +195,8 @@
     "nameLatin": "Pinus banksiana",
     "wikidataId": "Q806838",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/2015-09-23%204E-D2%20pig%20naturel%20DDumais.jpg",
+    "summary": "Borovice Banksova, t\u00E9\u017E zvan\u00E1 banksovka, je severoamerick\u00FD druh borovice s dv\u011Bma jehlicemi ve svaze\u010Dku a s v\u00EDce\u010Dl\u00E1nkov\u00FDmi letorosty.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Borovice_Banksova",
     "status": "ok"
   },
   {
@@ -182,6 +210,8 @@
     "nameLatin": "Cycas",
     "wikidataId": "Q161073",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycas%20inflorescence.jpg",
+    "summary": "Cykas (Cycas) je rod rostlin z \u010Deledi cykasovit\u00E9 (Cycadaceae). Rod cykas obsahuje p\u0159ibli\u017En\u011B 98 druh\u016F cykas\u016F a dal\u0161\u00EDch p\u0159ibli\u017En\u011B 8 poddruh\u016F z Asie a Austr\u00E1lie a Afriky. Jm\u00E9nem cykasy je nicm\u00E9n\u011B ozna\u010Dov\u00E1no v\u00EDce ne\u017E 300 druh\u016F rostlin v \u0161ir\u0161\u00ED t\u0159\u00EDd\u011B cykasy.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Cykas",
     "status": "ok"
   },
   {
@@ -196,6 +226,8 @@
     "nameLatin": "Abies alba",
     "wikidataId": "Q146992",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Abies%20alba%20Pyrenees-Orientales.jpg",
+    "summary": "Jedle b\u011Blokor\u00E1 je vysok\u00FD statn\u00FD jehli\u010Dnat\u00FD strom s\u00A0ku\u017Eelovitou a\u017E v\u00E1lcovitou korunou, jedin\u00FD st\u0159edoevropsk\u00FD z\u00E1stupce rodu jedle. Ve\u00A0st\u0159edn\u00ED Evrop\u011B roste v\u00A0horsk\u00FDch a\u00A0podhorsk\u00FDch les\u00EDch, spole\u010Dn\u011B s\u00A0bukem vytv\u00E1\u0159\u00ED nyn\u00ED ji\u017E vz\u00E1cn\u00E9 bukojedlov\u00E9 lesy. Sv\u00E9 optimum m\u00E1 v\u00A05.\u00A0lesn\u00EDm vegeta\u010Dn\u00EDm stupni (LVS) na\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Jedle_b%C4%9Blokor%C3%A1",
     "status": "ok"
   },
   {
@@ -225,6 +257,8 @@
     "nameLatin": "Agave",
     "wikidataId": "Q155874",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agave%20americana%20R01.jpg",
+    "summary": "Ag\u00E1ve je rozs\u00E1hl\u00FD rod sukulentn\u00EDch rostlin z \u010Deledi ch\u0159estovit\u00FDch (Asparagaceae). N\u011Bkter\u00E9 z nich maj\u00ED pr\u016Fmyslov\u00E9 vyu\u017Eit\u00ED \u2013 vyr\u00E1b\u00ED se z nich vl\u00E1kno sisal a z kmene modr\u00E9 ag\u00E1ve se p\u00E1l\u00ED tequila. Z jin\u00E9ho druhu ag\u00E1ve se vyr\u00E1b\u00ED p\u00E1lenka mezcal. Naopak kva\u0161en\u00EDm \u0161\u0165\u00E1vy z ag\u00E1v\u00ED se vyr\u00E1b\u00ED b\u011Blav\u00FD a mazlav\u00FD\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ag%C3%A1ve",
     "status": "ok"
   },
   {
@@ -233,6 +267,8 @@
     "nameLatin": "Ananas",
     "wikidataId": "Q147316",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ananas.comosus1web.jpg",
+    "summary": "Ananasovn\u00EDk (Ananas) je rod rostlin z \u010Deledi brom\u00E9liovit\u00E9 (Bromeliaceae), zn\u00E1m\u00FDch p\u0159edev\u0161\u00EDm pro sv\u00E1 plodenstv\u00ED ozna\u010Dovan\u00E1 jako ananas. P\u0159esn\u00FD po\u010Det druh\u016F rodu nen\u00ED zn\u00E1m. Pro sv\u00E9 aromatick\u00E9 souplod\u00ED se p\u011Bstuj\u00ED hlavn\u011B druhy A. bracteatus, A. fritzmaelleri a p\u0159edev\u0161\u00EDm A. comosus.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ananasovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -241,6 +277,8 @@
     "nameLatin": "Musa",
     "wikidataId": "Q8666090",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr%20050826-4195%20Musa%20sp..jpg",
+    "summary": "Ban\u00E1novn\u00EDk (Musa) je rod bylin z \u010Deledi ban\u00E1novn\u00EDkovit\u00FDch (Musaceae). Zahrnuje jak zakrsl\u00E9 druhy, velk\u00E9 jen n\u011Bkolik des\u00EDtek centimetr\u016F, tak z\u00E1stupce n\u00E1le\u017E\u00EDc\u00ED k nejvy\u0161\u0161\u00EDm bylin\u00E1m sv\u011Bta. Plody ban\u00E1novn\u00EDk\u016F, ban\u00E1ny, jsou \u017E\u00E1dan\u00E9 zbo\u017E\u00ED, kv\u016Fli kter\u00E9mu byli rozli\u010Dn\u00ED z\u00E1stupci rodu Musa zkulturn\u011Bni a r\u016Fzn\u011B\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ban%C3%A1novn%C3%ADk",
     "status": "ok"
   },
   {
@@ -249,6 +287,8 @@
     "nameLatin": "Gossypium",
     "wikidataId": "Q719312",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gossypium%20herbaceum%20002.JPG",
+    "summary": "Bavln\u00EDk (Gossypium) je rod rostlin z \u010Deledi sl\u00E9zovit\u00E9. Zahrnuje p\u0159es 50 druh\u016F a je roz\u0161\u00ED\u0159en v tropech a subtropech v\u0161ech kontinent\u016F. Nejv\u00EDce druh\u016F roste v Austr\u00E1lii, Mexiku a v oblasti severov\u00FDchodn\u00ED Afriky a Ar\u00E1bie. Bavln\u00EDky jsou ke\u0159e nebo i stromy s jednoduch\u00FDmi celistv\u00FDmi nebo dlanit\u011B\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Bavln%C3%ADk",
     "status": "ok"
   },
   {
@@ -257,6 +297,8 @@
     "nameLatin": "Cyclamen",
     "wikidataId": "Q147295",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wild%20cyclamens.jpg",
+    "summary": "Brambo\u0159\u00EDk (Cyclamen) je rod zahradnicky v\u00FDznamn\u00FDch okrasn\u00FDch rostlin, kter\u00E9 se p\u011Bstuj\u00ED jako hrnkov\u00E9 nebo k\u00A0\u0159ezu kv\u011Bt\u016F. Obsahuje asi 20\u00A0druh\u016F, z\u00A0nich\u017E mnoh\u00E9 jsou pou\u017E\u00EDv\u00E1ny pro \u0161lecht\u011Bn\u00ED nov\u00FDch kultivar\u016F. P\u016Fvodn\u00ED druhy b\u00FDvaj\u00ED obvykle m\u00E9n\u011B vzhledn\u00E9, jsou v\u0161ak odoln\u011Bj\u0161\u00ED v\u016F\u010Di nemocem a m\u00E9n\u011B n\u00E1ro\u010Dn\u00E9 na\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Brambo%C5%99%C3%ADk",
     "status": "ok"
   },
   {
@@ -265,6 +307,8 @@
     "nameLatin": "Bromelia",
     "wikidataId": "Q131432",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bromelia%20karatas2.jpg",
+    "summary": "Brom\u00E9lie (Bromelia) je rod tropick\u00FDch rostlin v \u010Deledi brom\u00E9liovit\u00FDch (Bromeliaceae), roz\u0161\u00ED\u0159en\u00FDch v oblasti Latinsk\u00E9 Ameriky. Rostliny byly pojmenov\u00E1ny po \u0161v\u00E9dsk\u00E9m l\u00E9ka\u0159i a botanikovi Olafu Bromeliovi.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Brom%C3%A9lie",
     "status": "ok"
   },
   {
@@ -279,6 +323,8 @@
     "nameLatin": "Origanum vulgare",
     "wikidataId": "Q134283",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Origanum%20vulgare%20inflorescence%20-%20Keila.jpg",
+    "summary": "Dobromysl obecn\u00E1 je rostlina z \u010Deledi hluchavkovit\u00FDch. Vyu\u017E\u00EDv\u00E1 se jako ko\u0159en\u00ED i jako l\u00E9\u010Div\u00E1 bylina.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Dobromysl_obecn%C3%A1",
     "status": "ok"
   },
   {
@@ -287,6 +333,8 @@
     "nameLatin": "oregano",
     "wikidataId": "Q92581152",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oregano-spice.jpg",
+    "summary": "Oregano je ozna\u010Den\u00ED pro ko\u0159en\u00ED, v n\u011Bm\u017E p\u0159eva\u017Eujc\u00EDmi slo\u017Ekami jsou thymol a karvakrol. Pou\u017E\u00EDvaj\u00ED se rozdrcen\u00E9 su\u0161en\u00E9 listy r\u016Fzn\u00FDch bylin.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Oregano",
     "status": "ok"
   },
   {
@@ -295,6 +343,8 @@
     "nameLatin": "Corydalis cava",
     "wikidataId": "Q161556",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Poertschach%20Seeburger%20Weg%20Hohler%20Lerchensporn%2024032014%20133.jpg",
+    "summary": "Dymnivka dut\u00E1 je vytrval\u00E1 bylina z \u010Deledi makovit\u00FDch, p\u016Fvodn\u00ED \u010Dele\u010F zem\u011Bd\u00FDmovit\u00E9 byla taxonomick\u00FDm syst\u00E9mem APG III zru\u0161ena. Cel\u00E1 rostlina, zejm\u00E9na hl\u00EDza, je jedovat\u00E1. Obsahuje a\u017E 6% alkaloid\u016F v su\u0161in\u011B. Z dymnivky dut\u00E9 se tak d\u00E1 vyrobit siln\u00FD opi\u00E1t.[zdroj?]",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Dymnivka_dut%C3%A1",
     "status": "ok"
   },
   {
@@ -303,6 +353,8 @@
     "nameLatin": "Philodendron",
     "wikidataId": "Q131880",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Philodendron%20giganteum03.jpg",
+    "summary": "Filodendron (Philodendron) je rod rostlin z \u010Deledi \u00E1r\u00F3novit\u00E9. Jsou to mal\u00E9 a\u017E robustn\u00ED, vytrval\u00E9 byliny s celistv\u00FDmi nebo \u010Dlen\u011Bn\u00FDmi, \u0159ap\u00EDkat\u00FDmi listy a drobn\u00FDmi kv\u011Bty v palicovit\u00FDch kv\u011Btenstv\u00EDch obalen\u00FDch toulcem. Plodem je bobule. V p\u0159\u00EDrod\u011B rostou jako epifyty a poloepifyty v korun\u00E1ch strom\u016F, ale\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Filodendron",
     "status": "ok"
   },
   {
@@ -311,6 +363,8 @@
     "nameLatin": "Heliconia",
     "wikidataId": "Q624242",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Heliconia%20latispatha%20%28Starwiz%29.jpg",
+    "summary": "Helik\u00F3nie (Heliconia) je rod rostlin z \u010Deledi helik\u00F3niovit\u00E9 a jedin\u00FD rod t\u00E9to \u010Deledi..",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Helik%C3%B3nie",
     "status": "ok"
   },
   {
@@ -319,6 +373,8 @@
     "nameLatin": "Viscum album",
     "wikidataId": "Q144940",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Viscum%20album%202026%20G1.jpg",
+    "summary": "Jmel\u00ED b\u00EDl\u00E9 je vidli\u010Dnat\u011B rozv\u011Btven\u00FD, st\u00E1lezelen\u00FD poloparazitick\u00FD ke\u0159\u00EDk z \u010Deledi sant\u00E1lovit\u00FDch (Santalaceae) ; v n\u011Bkter\u00FDch star\u0161\u00EDch taxonomick\u00FDch syst\u00E9mech bylo \u0159azeno do \u010Deledi ochmetovit\u00E9 (Loranthaceae) nebo jmelovit\u00E9 (Viscaceae). V rozsoch\u00E1ch a na vrcholech v\u011Btv\u00ED vykv\u00E9taj\u00ED vidlany dvoudom\u00FDch\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Jmel%C3%AD_b%C3%ADl%C3%A9",
     "status": "ok"
   },
   {
@@ -334,6 +390,8 @@
     "nameLatin": "Elettaria cardamomum",
     "wikidataId": "Q33466",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/ElettariaCardamomum.jpg",
+    "summary": "Kardamovn\u00EDk obecn\u00FD, zkr\u00E1cen\u011B zvan\u00FD t\u00E9\u017E kardamom \u010Di kardamon, je statn\u00E1 bylina z \u010Deledi z\u00E1zvorn\u00EDkovit\u00FDch. Jej\u00ED plody a oddenky se pou\u017E\u00EDvaj\u00ED jako ko\u0159en\u00ED.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Kardamovn%C3%ADk_obecn%C3%BD",
     "status": "ok"
   },
   {
@@ -342,6 +400,8 @@
     "nameLatin": "Convallaria majalis",
     "wikidataId": "Q101711",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Convallaria%20majalis%20inflorescence%20-%20Keila.jpg",
+    "summary": "Konvalinka vonn\u00E1 je vytrval\u00E1 jedovat\u00E1 rostlina z \u010Deledi ch\u0159estovit\u00E9 (Asparagaceae). Star\u0161\u00ED taxonomick\u00E9 syst\u00E9my ji \u010Dasto \u0159adily do \u010Deledi listnatcovit\u00E9 (Ruscaceae), konvalinkovit\u00E9 (Convallariaceae), pop\u0159. liliovit\u00E9 v\u00A0\u0161ir\u0161\u00EDm pojet\u00ED. Je roz\u0161\u00ED\u0159ena po cel\u00E9 Evrop\u011B vyjma nejsevern\u011Bj\u0161\u00EDch a nejji\u017En\u011Bj\u0161\u00EDch\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Konvalinka_vonn%C3%A1",
     "status": "ok"
   },
   {
@@ -350,6 +410,8 @@
     "nameLatin": "Festuca",
     "wikidataId": "Q157337",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lolium-pratense1web.jpg",
+    "summary": "Kost\u0159ava (Festuca) je rod trav, tedy rostlin z \u010Deledi lipnicovit\u00FDch (Poaceae). Jedn\u00E1 se p\u0159ev\u00E1\u017En\u011B o vytrval\u00E9 byliny. Jsou hust\u011B nebo i voln\u011B trsnat\u00E9, \u0159id\u010Deji vytv\u00E1\u0159ej\u00ED v\u00FDb\u011B\u017Eky. Listy jsou ploch\u00E9 nebo s\u00ED\u0165nat\u011B a\u017E \u0161t\u011Btinovit\u011B svinut\u00E9, na vn\u011Bj\u0161\u00ED stran\u011B listu se p\u0159i b\u00E1zi nach\u00E1z\u00ED jaz\u00FD\u010Dek. Kv\u011Bty jsou v\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Kost%C5%99ava",
     "status": "ok"
   },
   {
@@ -358,6 +420,8 @@
     "nameLatin": "Gagea lutea",
     "wikidataId": "Q120042",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gagea%20whole%20plant.jpg",
+    "summary": "K\u0159ivatec \u017Elut\u00FD je typick\u00E1 jarn\u00ED rostlina z \u010Deledi liliovit\u00FDch. Jedn\u00E1 se o trvalku, tedy v\u00EDceletou a vytrvalou rostlinu. Dor\u016Fst\u00E1 d\u00E9lky 10\u201330 cm, na stonku se nach\u00E1z\u00ED jeden a\u017E 10 citronov\u011B \u017Elut\u00FDch, vn\u011B \u017Elutozelen\u00FDch kv\u011Bt\u016F. Kv\u011Bty jsou mal\u00E9 a maj\u00ED 6 okv\u011Btn\u00EDch l\u00EDstk\u016F. Kvete v b\u0159eznu a dubnu. K\u0159ivatec\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/K%C5%99ivatec_%C5%BElut%C3%BD",
     "status": "ok"
   },
   {
@@ -366,6 +430,8 @@
     "nameLatin": "Zea mays",
     "wikidataId": "Q11575",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corntassel%207095.jpg",
+    "summary": "Kuku\u0159ice set\u00E1 je druh jednod\u011Blo\u017En\u00E9 rostliny z \u010Deledi lipnicovit\u00FDch (Poaceae). \u010Cesk\u00FD n\u00E1zev kuku\u0159ice pat\u0159\u00ED mezi novotvary vytvo\u0159en\u00E9 v 19. stolet\u00ED Janem Svatoplukem Preslem.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Kuku%C5%99ice_set%C3%A1",
     "status": "ok"
   },
   {
@@ -374,6 +440,8 @@
     "nameLatin": "Curcuma",
     "wikidataId": "Q33551",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Curcuma%20alismatifolia1.jpg",
+    "summary": "Kurkumovn\u00EDk (Curcuma), \u010Desky t\u00E9\u017E kurkuma, je rod rostlin z \u010Deledi z\u00E1zvorn\u00EDkovit\u00E9. Jsou to aromatick\u00E9, vytrval\u00E9 byliny s neprav\u00FDm stonkem tvo\u0159en\u00FDm b\u00E1zemi list\u016F a du\u017Enat\u00FDmi oddenky. Kvetou bu\u010F na vrcholu stonku, nebo kv\u011Btenstv\u00ED vyr\u00E1\u017E\u00ED samostatn\u011B p\u0159\u00EDmo z oddenku. Plodem je tobolka.\nRod zahrnuje asi\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Kurkumovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -382,6 +450,8 @@
     "nameLatin": "Cardamine bulbifera",
     "wikidataId": "Q244583",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cardamine%20bulbifera%20W.jpg",
+    "summary": "Ky\u010Delnice cibulkonosn\u00E1 je lesn\u00ED bylina z \u010Deledi brukvovit\u00FDch.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ky%C4%8Delnice_cibulkonosn%C3%A1",
     "status": "ok"
   },
   {
@@ -390,6 +460,8 @@
     "nameLatin": "Nepenthes",
     "wikidataId": "Q217530",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nepenthes%20peltata.jpg",
+    "summary": "L\u00E1\u010Dkovka (Nepenthes) je jedin\u00FD rod \u010Deledi l\u00E1\u010Dkovkovit\u00E9 (Nepenthaceae) vy\u0161\u0161\u00EDch dvoud\u011Blo\u017En\u00FDch rostlin. Z\u00E1stupci tohoto rodu pat\u0159\u00ED mezi jedny z\u00A0nejzn\u00E1m\u011Bj\u0161\u00EDch maso\u017Erav\u00FDch rostlin. Tyto rostliny lapaj\u00ED drobn\u00E9 \u017Eivo\u010Dichy pomoc\u00ED speci\u00E1ln\u00EDch lapac\u00EDch org\u00E1n\u016F, l\u00E1\u010Dek, kter\u00E9 se vyv\u00EDjej\u00ED na konc\u00EDch list\u016F\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/L%C3%A1%C4%8Dkovka",
     "status": "ok"
   },
   {
@@ -404,6 +476,8 @@
     "nameLatin": "Lavandula stoechas",
     "wikidataId": "Q1342976",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Topped%20lavendar%20flowerhead.jpg",
+    "summary": "Levandule korunkat\u00E1, zvan\u00E1 t\u00E9\u017E levandule klasnat\u00E1, hl\u00E1vkovit\u00E1, smilovit\u00E1, francouzsk\u00E1 \u010Di ou\u0161kat\u00E1, je druh rostliny z \u010Deledi hluchavkovit\u00FDch, poch\u00E1zej\u00EDc\u00ED z oblasti St\u0159edomo\u0159\u00ED.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Levandule_korunkat%C3%A1",
     "status": "ok"
   },
   {
@@ -412,6 +486,8 @@
     "nameLatin": "Tropaeolum majus",
     "wikidataId": "Q156288",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tropaeolum%20majus%202005%20G1.jpg",
+    "summary": "Licho\u0159e\u0159i\u0161nice v\u011Bt\u0161\u00ED je rostlina z\u00A0\u010Deledi licho\u0159e\u0159i\u0161nicovit\u00FDch, jej\u00ED lidov\u00FD n\u00E1zev je \u0159e\u0159icha[zdroj?], zahradnick\u00FD t\u00E9\u017E kapuc\u00EDnka.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Licho%C5%99e%C5%99i%C5%A1nice_v%C4%9Bt%C5%A1%C3%AD",
     "status": "ok"
   },
   {
@@ -420,6 +496,8 @@
     "nameLatin": "Amaracum",
     "wikidataId": "Q22694",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Origanum%20majorana.jpg",
+    "summary": "Major\u00E1nka zahradn\u00ED je aromatick\u00E1 a l\u00E9\u010Div\u00E1 rostlina z \u010Deledi hluchavkovit\u00FDch (Lamiaceae).",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Major%C3%A1nka_zahradn%C3%AD",
     "status": "ok"
   },
   {
@@ -427,6 +505,8 @@
     "nameCs": "mate\u0159\u00EDdou\u0161ka",
     "nameLatin": "Mate\u0159\u00EDdou\u0161ka",
     "wikidataId": "Q12036055",
+    "summary": "Mate\u0159\u00EDdou\u0161ka je m\u011Bs\u00ED\u010Dn\u00EDk pro d\u011Btsk\u00E9 \u010Dten\u00E1\u0159e do dvan\u00E1cti let. Prvn\u00ED \u010D\u00EDslo bylo vyd\u00E1no 19.\u00A0prosince 1945. \u010Casopis b\u011Bhem sv\u00E9 existence reagoval na aktu\u00E1ln\u00ED dobov\u00E9 n\u00E1roky a z\u00E1jem \u010Dten\u00E1\u0159\u016F. Prvn\u00ED desetilet\u00ED ur\u010Doval podobu \u010Dasopisu \u201Eprogram estetick\u00FDch hodnot\u201C. Obsah byl zam\u011B\u0159en na kvalitn\u00ED \u010Detbu pro\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Mate%C5%99%C3%ADdou%C5%A1ka_(%C4%8Dasopis)",
     "status": "missing"
   },
   {
@@ -435,6 +515,8 @@
     "nameLatin": "Muscari",
     "wikidataId": "Q161151",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Blauwe%20druif%20vdg.jpg",
+    "summary": "Mod\u0159enec (Muscari) je rod jednod\u011Blo\u017En\u00FDch rostlin z \u010Deledi ch\u0159estovit\u00E9 (Asparagaceae). N\u011Bkte\u0159\u00ED auto\u0159i \u0159ad\u00ED rod mod\u0159enec (Muscari) do \u010Deledi liliovit\u00E9 v \u0161ir\u0161\u00EDm pojet\u00ED, d\u0159\u00EDve se tak\u00E9 \u0159adil pod rod hyacintovit\u00E9 (Hyacinthaceae). N\u011Bkte\u0159\u00ED auto\u0159i vyli\u0161uj\u00ED z rodu Muscari je\u0161t\u011B men\u0161\u00ED rod Leopoldia Parl.,\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Mod%C5%99enec",
     "status": "ok"
   },
   {
@@ -443,6 +525,8 @@
     "nameLatin": "Monstera",
     "wikidataId": "Q159216",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr%20080731-9572%20Monstera%20deliciosa.jpg",
+    "summary": "Monstera (Monstera) je rod rostlin z \u010Deledi \u00E1r\u00F3novit\u00E9. Jsou to vesm\u011Bs mohutn\u00E9 li\u00E1ny, vyskytuj\u00EDc\u00ED se v\u00FDhradn\u011B v tropick\u00E9 Americe. V\u011Bt\u0161ina druh\u016F m\u00E1 rozm\u011Brn\u00E9, charakteristicky d\u011Brovan\u00E9 listy. Kv\u011Bty jsou uspo\u0159\u00E1dan\u00E9 do palice s toulcem a jsou opylov\u00E1ny hmyzem. Plodem jsou bobule spojen\u00E9 do palicovit\u00E9ho\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Monstera",
     "status": "ok"
   },
   {
@@ -451,6 +535,8 @@
     "nameLatin": "passiflora",
     "wikidataId": "Q161185",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Passiflora%2001%20ies.jpg",
+    "summary": "Mu\u010Denka (Passiflora) je rod vytrval\u00FDch, v\u011Bt\u0161inou pop\u00EDnav\u00FDch bylin, ale tak\u00E9 ke\u0159\u016F z \u010Deledi mu\u010Denkovit\u00FDch. V\u011Bt\u0161ina z nich se vyzna\u010Duje n\u00E1padn\u00FDmi pravideln\u00FDmi kv\u011Bty neobvykl\u00FDch tvar\u016F i barev. Najdeme ale i druhy s kv\u011Bty zcela nen\u00E1padn\u00FDmi. Kv\u011Bty vyr\u016Fstaj\u00ED z\u00A0pa\u017Ed\u00ED list\u016F a kvetou obvykle jen jeden den.\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Mu%C4%8Denka",
     "status": "ok"
   },
   {
@@ -459,6 +545,8 @@
     "nameLatin": "Loranthus",
     "wikidataId": "Q163517",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Loranthus%20europaeus%20Sturm43.jpg",
+    "summary": "Ochmet (Loranthus) je rod rostlin z \u010Deledi ochmetovit\u00E9. Jsou to opadav\u00E9 nebo st\u00E1lezelen\u00E9 poloparazitick\u00E9 ke\u0159e se vst\u0159\u00EDcn\u00FDmi listy a nen\u00E1padn\u00FDmi p\u0159isedl\u00FDmi kv\u011Bty, rostouc\u00ED zejm\u00E9na na dubech. Plodem je bobule.\nRod zahrnuje v z\u00E1vislosti na taxonomick\u00E9m pojet\u00ED od 2 do 10 druh\u016F. Je roz\u0161\u00ED\u0159en od Evropy\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ochmet",
     "status": "ok"
   },
   {
@@ -477,6 +565,8 @@
     "nameLatin": "Ficaria verna",
     "wikidataId": "Q157557",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/20150324Ficaria%20verna4.jpg",
+    "summary": "Orsej jarn\u00ED je jedovat\u00E1 bylina z \u010Deledi prysky\u0159n\u00EDkovit\u00FDch.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Orsej_jarn%C3%AD",
     "status": "ok"
   },
   {
@@ -485,6 +575,8 @@
     "nameLatin": "Pulmonaria officinalis",
     "wikidataId": "Q324331",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pulmonaria%20officinalis%20800.jpg",
+    "summary": "Plicn\u00EDk l\u00E9ka\u0159sk\u00FD je l\u00E9\u010Div\u00E1 rostlina z \u010Deledi brutn\u00E1kovit\u00FDch. Roste v h\u00E1j\u00EDch a lu\u017En\u00EDch les\u00EDch. Byl rovn\u011B\u017E typickou rostlinou st\u0159edov\u011Bk\u00FDch zahrad a v sou\u010Dasnosti se jako hajni\u010Dka p\u011Bstuje p\u0159edev\u0161\u00EDm na venkovsk\u00FDch zahrad\u00E1ch.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Plicn%C3%ADk_l%C3%A9ka%C5%99sk%C3%BD",
     "status": "ok"
   },
   {
@@ -506,6 +598,8 @@
     "nameLatin": "Arachis hypogaea",
     "wikidataId": "Q37383",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arachis%20hypogaea%20-%20K%C3%B6hler%E2%80%93s%20Medizinal-Pflanzen-163.jpg",
+    "summary": "Podzemnice olejn\u00E1 je rostlina z \u010Deledi bobovit\u00FDch. Jedn\u00E1 se o lu\u0161t\u011Bninu. Plodem je lusk obsahuj\u00EDc\u00ED semena s typicky fialovo\u010Derven\u00FDm pap\u00EDrov\u00FDm obalem, kter\u00E1 jsou zn\u00E1m\u00E1 jako ara\u0161\u00EDdy nebo bursk\u00E9 o\u0159\u00ED\u0161ky.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Podzemnice_olejn%C3%A1",
     "status": "ok"
   },
   {
@@ -514,6 +608,8 @@
     "nameLatin": "Protea",
     "wikidataId": "Q227822",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Protea%20nerifola%20close.jpg",
+    "summary": "Protea (Protea) je rod rostlin z \u010Deledi proteovit\u00E9, kter\u00FD byl Carlem von Linn\u00E9 pojmenov\u00E1n po bohu Proteovi, kter\u00FD m\u011Bl stejn\u011B jako tento rod velmi prom\u011Bnlivou podobu. Roste p\u0159edev\u0161\u00EDm v ji\u017En\u00ED Africe.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Protea",
     "status": "ok"
   },
   {
@@ -527,6 +623,8 @@
     "nameLatin": "Rafflesia arnoldii",
     "wikidataId": "Q161888",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafflesia%20Arnoldii%20Batang%20Palupuah%20Indonesia.jpg",
+    "summary": "Rafl\u00E9zie Arnoldova je tropick\u00E1 parazitick\u00E1 rostlina s\u00A0nejv\u011Bt\u0161\u00EDm solit\u00E9rn\u00EDm kv\u011Btem na sv\u011Bt\u011B. Kv\u011Bt s max. hmotnost\u00ED t\u00E9m\u011B\u0159 11\u00A0kg m\u00EDv\u00E1 pr\u016Fm\u011Br 0,6\u00A0a\u017E jeden metr. Nejv\u011Bt\u0161\u00ED dosud zaznamenan\u00FD exempl\u00E1\u0159 z Indon\u00E9sie m\u011Bl pr\u016Fm\u011Br 111 cm, tak\u017Ee o \u010Dty\u0159i centimetry p\u0159ekonal p\u0159edchoz\u00EDho \u201Erekordmana\u201C, kter\u00FD byl tak\u00E9\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Rafl%C3%A9zie_Arnoldova",
     "status": "ok"
   },
   {
@@ -541,6 +639,8 @@
     "nameLatin": "Drosera rotundifolia",
     "wikidataId": "Q21187",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Drosera%20rotondifolia.JPG",
+    "summary": "Rosnatka okrouhlolist\u00E1 je maso\u017Erav\u00E1 rostlina z \u010Deledi rosnatkovit\u00E9, rostouc\u00ED nej\u010Dast\u011Bji v ra\u0161elini\u0161t\u00EDch, mok\u0159adech a mo\u010D\u00E1lech. Pat\u0159\u00ED k nejb\u011B\u017En\u011Bj\u0161\u00EDm druh\u016Fm rosnatek \u2013 je roz\u0161\u00ED\u0159en\u00E1 v cel\u00E9 severn\u00ED Evrop\u011B, na Sibi\u0159i, v severn\u00ED Americe, Japonsku a na Nov\u00E9 Guineji. V roce 1992 se stala n\u011Bmeckou\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Rosnatka_okrouhlolist%C3%A1",
     "status": "ok"
   },
   {
@@ -554,6 +654,8 @@
     "nameLatin": "Salvia rosmarinus",
     "wikidataId": "Q102240169",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/P1090247%284x3%29-Rosmarinus%20officinalis%20%2841960388224%29.jpg",
+    "summary": "\u0160alv\u011Bj rozmar\u00FDna, zn\u00E1m\u00E1 t\u00E9\u017E pod star\u0161\u00EDmi n\u00E1zvy rozmar\u00FDn l\u00E9ka\u0159sk\u00FD, resp. rozmar\u00FDna l\u00E9ka\u0159sk\u00E1, je st\u00E1lezelen\u00E1 l\u00E9\u010Div\u00E1 rostlina z \u010Deledi hluchavkovit\u00FDch, ke\u0159ovit\u00E9ho vzr\u016Fstu. Poch\u00E1z\u00ED ze St\u0159edomo\u0159\u00ED, \u0161iroce je p\u011Bstov\u00E1na pro okrasu a jako ko\u0159en\u00ED.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/%C5%A0alv%C4%9Bj_rozmar%C3%BDna",
     "status": "ok"
   },
   {
@@ -562,6 +664,8 @@
     "nameLatin": "Anemone nemorosa",
     "wikidataId": "Q161056",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anemone%20nemorosa%20001.JPG",
+    "summary": "Sasanka hajn\u00ED je rostlina z\u00A0\u010Deledi prysky\u0159n\u00EDkovit\u00FDch. Sasanka pat\u0159\u00ED k prvn\u00EDm posl\u016Fm jara, je to vytrval\u00E1 bylina, nanejv\u00FD\u0161 30 centimetr\u016F vysok\u00E1. Charakteristick\u00FD je pro ni plaziv\u00FD oddenek a na konci lodyhy zpravidla jeden b\u00EDl\u00FD kv\u011Bt s nej\u010Dast\u011Bji \u0161esti okv\u011Btn\u00EDmi l\u00EDstky. Roste v listnat\u00FDch les\u00EDch, kde\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Sasanka_hajn%C3%AD",
     "status": "ok"
   },
   {
@@ -570,6 +674,8 @@
     "nameLatin": "Anemone ranunculoides",
     "wikidataId": "Q161045",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anemone%20ranunculoides%20sl7.jpg",
+    "summary": "Sasanka prysky\u0159n\u00EDkovit\u00E1 je jedovat\u00E1 rostlina z \u010Deledi prysky\u0159n\u00EDkovit\u00FDch. Latinsk\u00E9 rodov\u00E9 jm\u00E9no je odvozeno od \u0159eck\u00E9ho slova anemos = v\u00EDtr, jeliko\u017E rostlina se i p\u0159i slab\u00E9m v\u011Btru oh\u00FDb\u00E1 a jej\u00ED okv\u011Btn\u00ED l\u00EDstky snadno opad\u00E1vaj\u00ED.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Sasanka_prysky%C5%99n%C3%ADkovit%C3%A1",
     "status": "ok"
   },
   {
@@ -577,6 +683,8 @@
     "nameCs": "sko\u010Dec obecn\u00FD",
     "wikidataId": "Q155867",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Casterplant%2003.jpg",
+    "summary": "Sko\u010Dec obecn\u00FD je obl\u00EDben\u00E1 okrasn\u00E1 rostlina nen\u00E1ro\u010Dn\u00E1 na p\u011Bstov\u00E1n\u00ED p\u016Fvodem ze severov\u00FDchodn\u00ED Afriky a jihoz\u00E1padn\u00ED Asie. Je to jedin\u00FD druh rodu sko\u010Dec.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Sko%C4%8Dec_obecn%C3%BD",
     "status": "ok"
   },
   {
@@ -585,6 +693,8 @@
     "nameLatin": "Eriophorum vaginatum",
     "wikidataId": "Q161797",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Wollgras%20Eriophorum%20vaginatum.jpg",
+    "summary": "Suchop\u00FDr pochvat\u00FD je rostlina z \u010Deled\u00ED \u0161\u00E1chorovit\u00E9. Je charakteristickou rostlinou vrchovi\u0161\u0165 a p\u0159isp\u00EDv\u00E1 sv\u00FDmi vl\u00E1knit\u011B se t\u0159ep\u00EDc\u00EDmi pochvami k tvorb\u011B ra\u0161eliny. Dlouh\u00E9 okv\u011Btn\u00ED chlupy v\u0161ech suchop\u00FDr\u016F z\u016Fst\u00E1vaj\u00ED p\u0159isedl\u00E9 na plodu i po dozr\u00E1n\u00ED a vytv\u00E1\u0159ej\u00ED tak l\u00E9tac\u00ED, p\u0159\u00EDpadn\u011B plovac\u00ED apar\u00E1t k lep\u0161\u00EDmu\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Suchop%C3%BDr_pochvat%C3%BD",
     "status": "ok"
   },
   {
@@ -599,6 +709,8 @@
     "nameLatin": "Empetrum",
     "wikidataId": "Q218371",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20crowberry.jpg",
+    "summary": "\u0160icha (Empetrum) je mal\u00FD rod n\u00EDzk\u00FDch st\u00E1lezelen\u00FDch ke\u0159\u016F podobn\u00FDch v\u0159esovci, Jedn\u00E1 se o jedno nebo oboupohlavn\u00E9 ke\u0159e s mal\u00FDmi tlust\u00FDmi sv\u011Btle zelen\u00FDmi jehlicovit\u00FDmi 3\u201310\u00A0mm dlouh\u00FDmi podvinut\u00FDmi listy. Drobn\u00E9 kv\u011Bty jsou um\u00EDst\u011Bn\u00E9 v \u00FA\u017Elab\u00ED list\u016F.\nPlody jsou \u010Dern\u00E9 nebo \u010Derven\u00E9 peckovice podobn\u00E9\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/%C5%A0icha",
     "status": "ok"
   },
   {
@@ -614,6 +726,8 @@
     "nameLatin": "Saccharum officinarum",
     "wikidataId": "Q3391243",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Saccharum%20officinarum%2C%20Mozambique.jpg",
+    "summary": "T\u0159tinovec cukrov\u00FD, neboli cukrov\u00E1 t\u0159tina, je druh jednod\u011Blo\u017En\u00E9 rostliny z \u010Deledi lipnicovit\u00FDch (Poaceae). V dne\u0161n\u00ED dob\u011B je hojn\u011B p\u011Bstovan\u00E1 p\u0159edev\u0161\u00EDm kv\u016Fli vysok\u00E9mu obsahu cukru.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Cukrov%C3%A1_t%C5%99tina",
     "status": "ok"
   },
   {
@@ -622,6 +736,8 @@
     "nameLatin": "Pinguicula",
     "wikidataId": "Q161663",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinguicula%20moranensis.jpg",
+    "summary": "Tu\u010Dnice (Pinguicula) je rod rostlin z \u010Deledi bublinatkovit\u00E9 (Lentibulariaceae) a pat\u0159\u00ED mezi maso\u017Erav\u00E9 rostliny.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Tu%C4%8Dnice",
     "status": "ok"
   },
   {
@@ -630,6 +746,8 @@
     "nameLatin": "Menyanthes trifoliata",
     "wikidataId": "Q156153",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/%28MHNT%29%20Menyanthes%20trifoliata%20-%20Jardin%20Botanique%20Henri%20GAUSSEN.jpg",
+    "summary": "Vachta trojlist\u00E1 je b\u00EDle kvetouc\u00ED pion\u00FDrsk\u00E1 rostlina z \u010Deledi vachtovit\u00E9, jedin\u00FD z\u00E1stupce rodu vachta. Dosahuje v\u00FD\u0161ky 15\u201330 cm. V \u010CR je chr\u00E1n\u011Bna z\u00E1konem. Lidov\u00FD n\u00E1zev je ho\u0159k\u00FD jetel.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Vachta_trojlist%C3%A1",
     "status": "ok"
   },
   {
@@ -638,6 +756,8 @@
     "nameLatin": "Vanilla planifolia",
     "wikidataId": "Q7224923",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanilla%20plantation%20in%20wood%20dsc00190.jpg",
+    "summary": "Vanilovn\u00EDk plocholist\u00FD, t\u00E9\u017E vanilka plocholist\u00E1 nebo vanilka prav\u00E1, je epifytick\u00E1 lianovit\u00E1 orchidej z \u010Deledi vstava\u010Dovit\u00FDch, p\u011Bstovan\u00E1 pro jej\u00ED plody (tobolky), pou\u017E\u00EDvan\u00E9 jako ko\u0159en\u00ED vanilka.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Vanilovn%C3%ADk_plocholist%C3%BD",
     "status": "ok"
   },
   {
@@ -651,6 +771,8 @@
     "nameLatin": "Acacia",
     "wikidataId": "Q81666",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Acacia%20dealbata.jpg",
+    "summary": "Ak\u00E1cie (Acacia), \u010Desky t\u00E9\u017E kapinice, je rod rostlin z \u010Deledi bobovit\u00E9. Jsou to ke\u0159e, stromy nebo i li\u00E1ny s dvakr\u00E1t zpe\u0159en\u00FDmi listy. \u0158ada druh\u016F m\u00E1 listy s roz\u0161\u00ED\u0159en\u00FDm, ploch\u00FDm \u0159ap\u00EDkem a bez \u010Depele. Kv\u011Bty jsou drobn\u00E9, b\u00EDl\u00E9 nebo \u017Elut\u00E9, uspo\u0159\u00E1dan\u00E9 v kulovit\u00FDch klubk\u00E1ch nebo podlouhl\u00FDch hroznech.\nAk\u00E1cie\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ak%C3%A1cie",
     "status": "ok"
   },
   {
@@ -666,6 +788,8 @@
     "nameLatin": "Sambucus racemosa",
     "wikidataId": "Q157276",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sambucus%20racemosa%20%281%29.jpg",
+    "summary": "Bez \u010Derven\u00FD je listnat\u00FD ke\u0159 z \u010Deledi kalinovit\u00E9. Spolu s bezem \u010Dern\u00FDm a bezem chebd\u00ED pat\u0159\u00ED mezi t\u0159i p\u016Fvodn\u00ED druhy bezu v \u010CR.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Bez_%C4%8Derven%C3%BD",
     "status": "ok"
   },
   {
@@ -674,6 +798,8 @@
     "nameLatin": "Eucalyptus",
     "wikidataId": "Q45669",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eucalyptus%20tereticornis%20flowers%2C%20capsules%2C%20buds%20and%20foliage.jpeg",
+    "summary": "Blahovi\u010Dn\u00EDk (Eucalyptus), \u010Desky t\u00E9\u017E naz\u00FDvan\u00FD eukalyptus, je rod rostlin z \u010Deledi myrtovit\u00E9. Jsou to aromatick\u00E9 stromy a ke\u0159e s jednoduch\u00FDmi celokrajn\u00FDmi listy. Nejvy\u0161\u0161\u00ED druhy dor\u016Fstaj\u00ED v\u00FD\u0161ky 80 a\u017E 100 metr\u016F. Kv\u011Bty jsou oboupohlavn\u00E9, obsahuj\u00EDc\u00ED v\u011Bt\u0161\u00ED po\u010Det ty\u010Dinek a uspo\u0159\u00E1dan\u00E9 v okol\u00EDkovit\u00FDch\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Blahovi%C4%8Dn%C3%ADk",
     "status": "ok"
   },
   {
@@ -682,6 +808,8 @@
     "nameLatin": "Eucalyptus",
     "wikidataId": "Q45669",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eucalyptus%20tereticornis%20flowers%2C%20capsules%2C%20buds%20and%20foliage.jpeg",
+    "summary": "Blahovi\u010Dn\u00EDk (Eucalyptus), \u010Desky t\u00E9\u017E naz\u00FDvan\u00FD eukalyptus, je rod rostlin z \u010Deledi myrtovit\u00E9. Jsou to aromatick\u00E9 stromy a ke\u0159e s jednoduch\u00FDmi celokrajn\u00FDmi listy. Nejvy\u0161\u0161\u00ED druhy dor\u016Fstaj\u00ED v\u00FD\u0161ky 80 a\u017E 100 metr\u016F. Kv\u011Bty jsou oboupohlavn\u00E9, obsahuj\u00EDc\u00ED v\u011Bt\u0161\u00ED po\u010Det ty\u010Dinek a uspo\u0159\u00E1dan\u00E9 v okol\u00EDkovit\u00FDch\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Blahovi%C4%8Dn%C3%ADk",
     "status": "ok"
   },
   {
@@ -690,6 +818,8 @@
     "nameLatin": "Vaccinium myrtillus",
     "wikidataId": "Q5413585",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/203%20Vaccinum%20myrtillus%20L.jpg",
+    "summary": "Brusnice bor\u016Fvka je l\u00E9\u010Div\u00E1 rostlina z \u010Deledi v\u0159esovcovit\u00FDch, rodu brusnice, kter\u00E1 je zn\u00E1m\u00E1 pod lidov\u00FDm n\u00E1zvem bor\u016Fvka, jej\u00ED souvisl\u00FD porost tak\u00E9 jako bor\u016Fv\u010D\u00ED. Jej\u00ED modr\u00FD plod (bobule) stejn\u00E9ho n\u00E1zvu m\u00E1 v\u00FDraznou chu\u0165 a schopnost barvit do fialova. Je zdrojem antioxidant\u016F, kter\u00E9 mohou mj. p\u016Fsobit\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Brusnice_bor%C5%AFvka",
     "status": "ok"
   },
   {
@@ -698,6 +828,8 @@
     "nameLatin": "Vaccinium vitis-idaea",
     "wikidataId": "Q93235",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vaccinium%20vitis-idaea%2020060824%20003.jpg",
+    "summary": "Brusnice brusinka je rostlina z \u010Deledi v\u0159esovcovit\u00FDch. Plodem t\u00E9to rostliny je brusinka, kter\u00E1 dala jm\u00E9no cel\u00E9 rostlin\u011B. Jako dal\u0161\u00ED brusnice roste v kysel\u00FDch, na miner\u00E1ly chud\u00FDch p\u016Fd\u00E1ch, konkr\u00E9tn\u011B na svaz\u00EDch kopc\u016F a hor jehli\u010Dnat\u00FDch les\u016F, na v\u0159esovi\u0161t\u00EDch i ra\u0161elini\u0161t\u00EDch v m\u00EDrn\u00E9m p\u00E1su severn\u00ED\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Brusnice_brusinka",
     "status": "ok"
   },
   {
@@ -706,6 +838,8 @@
     "nameLatin": "Betula pendula",
     "wikidataId": "Q156895",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Betula%20pendula%20Finland.jpg",
+    "summary": "B\u0159\u00EDza b\u011Blokor\u00E1, tak\u00E9 b\u0159\u00EDza bradavi\u010Dnat\u00E1 nebo b\u0159\u00EDza b\u00EDl\u00E1, je listnat\u00E1 d\u0159evina z \u010Deledi b\u0159\u00EDzovit\u00FDch. Je to nejhojn\u011Bj\u0161\u00ED druh b\u0159\u00EDzy v Evrop\u011B. D\u016Fvod jej\u00EDho dalekos\u00E1hl\u00E9ho roz\u0161\u00ED\u0159en\u00ED od ji\u017En\u00ED Evropy a\u017E na dalek\u00FD sever, p\u0159\u00EDpadn\u011B do odpov\u00EDdaj\u00EDc\u00EDch v\u00FD\u0161kov\u00FDch poloh alpsk\u00FDch poho\u0159\u00ED Evropy, spo\u010D\u00EDv\u00E1 v jej\u00ED\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/B%C5%99%C3%ADza_b%C4%9Blokor%C3%A1",
     "status": "ok"
   },
   {
@@ -720,6 +854,8 @@
     "nameCs": "cisty",
     "nameLatin": "plain text",
     "wikidataId": "Q1145976",
+    "summary": "Prost\u00FD text je v informatice ozna\u010Den\u00ED ulo\u017Een\u00ED textu do souboru ve form\u011B, kdy jsou ulo\u017Eeny pouze jednotliv\u00E9 znaky bez form\u00E1tovac\u00EDch informac\u00ED. Takov\u00FD soubor se pak naz\u00FDv\u00E1 textov\u00FD soubor. Hlavn\u00ED v\u00FDhodou prost\u00E9ho textu je jeho p\u0159\u00EDm\u00E1 \u010Ditelnost bez nutnosti interpretovat obsah souboru speci\u00E1ln\u00EDm\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Prost%C3%BD_text",
     "status": "missing"
   },
   {
@@ -728,6 +864,8 @@
     "nameLatin": "Citrus",
     "wikidataId": "Q81513",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/OrangeBloss%20wb.jpg",
+    "summary": "Citrus je rod rostlin z\u00A0\u010Deledi routovit\u00E9 (Rutaceae). Jsou to st\u00E1lezelen\u00E9, teplomiln\u00E9, v\u011Bt\u0161inou trnit\u00E9 stromy \u010Di ke\u0159e s p\u0159ev\u00E1\u017En\u011B jednoduch\u00FDmi, lehce ko\u017Eovit\u00FDmi listy, kter\u00E9 p\u016Fvodn\u011B poch\u00E1zej\u00ED z\u00A0tropick\u00E9 a subtropick\u00E9 jihov\u00FDchodn\u00ED Asie a Austr\u00E1lie. Slovo citrus poch\u00E1z\u00ED z\u00A0staro\u0159eck\u00E9ho kedros nebo\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Citrus",
     "status": "ok"
   },
   {
@@ -741,6 +879,8 @@
     "nameLatin": "Gleditsia",
     "wikidataId": "Q161250",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gleditsia%20triacanthos01.JPEG",
+    "summary": "D\u0159ezovec (Gleditsia) je rod rostlin pat\u0159\u00EDc\u00ED do \u010Deledi bobovit\u00E9 (Fabaceae). D\u0159ezovce jsou d\u0159eviny se slo\u017Een\u00FDmi listy a \u010Dasto s n\u00E1padn\u00FDmi dlouh\u00FDmi trny. Poch\u00E1zej\u00ED z Asie, ze Severn\u00ED Ameriky a Ji\u017En\u00ED Ameriky.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/D%C5%99ezovec",
     "status": "ok"
   },
   {
@@ -749,6 +889,8 @@
     "nameLatin": "Quercus ilex",
     "wikidataId": "Q218155",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quercus%20ilex%2C%20Livorno.JPG",
+    "summary": "Dub cesm\u00EDnovit\u00FD \u010Di tak\u00E9 dub cesm\u00EDnov\u00FD, star\u0161\u00EDm ozna\u010Den\u00EDm \u010Desvina, je st\u00E1lezelen\u00FD strom, vyskytuj\u00EDc\u00ED se v oblasti St\u0159edomo\u0159\u00ED, kde tvo\u0159il sou\u010D\u00E1st dnes ji\u017E v\u011Bt\u0161inou vyk\u00E1cen\u00FDch st\u00E1lezelen\u00FDch les\u016F a v sou\u010Dasnosti roste zejm\u00E9na v porostech st\u0159edomo\u0159sk\u00E9 vegetace naz\u00FDvan\u00FDch makchie. Ve st\u0159edoevropsk\u00FDch\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Dub_cesm%C3%ADnovit%C3%BD",
     "status": "ok"
   },
   {
@@ -764,6 +906,8 @@
     "nameLatin": "Quercus coccifera",
     "wikidataId": "Q158178",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quercus%20coccifera%20Bellotas%202010-10-03%20DehesaBoyaldePuertollano.jpg",
+    "summary": "Dub kermesov\u00FD, zvan\u00FD t\u00E9\u017E dub \u010Dervcov\u00FD, je druh d\u0159eviny z\u00A0\u010Deledi bukovit\u00FDch, p\u0159irozen\u011B se vyskytuj\u00EDc\u00ED v oblasti St\u0159edomo\u0159\u00ED. Druhov\u00E9 jm\u00E9no poch\u00E1z\u00ED od \u010Dervce kermesov\u00E9ho, co\u017E je \u010Dervec, kter\u00FD na rostlin\u011B parazituje; ve st\u0159edov\u011Bku se pou\u017E\u00EDval pro v\u00FDrobu barviva (kermes), kter\u00E9 je druhem karm\u00EDnu. Z\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Dub_kermesov%C3%BD",
     "status": "ok"
   },
   {
@@ -772,6 +916,8 @@
     "nameLatin": "Quercus suber",
     "wikidataId": "Q156137",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Quercus%20suber%20JPG1.jpg",
+    "summary": "Dub korkov\u00FD je listnat\u00FD strom z \u010Deledi bukovit\u00FDch.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Dub_korkov%C3%BD",
     "status": "ok"
   },
   {
@@ -780,6 +926,8 @@
     "nameLatin": "Durio zibethinus",
     "wikidataId": "Q134185",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Durian.jpg",
+    "summary": "Durian je jedl\u00E9 ovoce n\u011Bkolika druh\u016F strom\u016F pat\u0159\u00EDc\u00EDch do rodu Durio, z \u010Deledi sl\u00E9zovit\u00E9 (Malvaceae). Mezi t\u0159iceti druhy durianu je zn\u00E1mo dev\u011Bt, kter\u00E9 plod\u00ED jedl\u00E9 ovoce. N\u011Bkter\u00E9 dal\u0161\u00ED druhy nejsou dob\u0159e prozkoum\u00E1ny.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Durian",
     "status": "ok"
   },
   {
@@ -788,6 +936,8 @@
     "nameLatin": "Dipterocarpaceae",
     "wikidataId": "Q580593",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dipterocarpus%20retusus%20-%20K%C3%B6hler%E2%80%93s%20Medizinal-Pflanzen-054.jpg",
+    "summary": "Dvojk\u0159\u00EDdl\u00E1\u010Dovit\u00E9 (Dipterocarpaceae) je \u010Dele\u010F vy\u0161\u0161\u00EDch dvoud\u011Blo\u017En\u00FDch rostlin z \u0159\u00E1du sl\u00E9zotvar\u00E9 (Malvales). Jsou to vesm\u011Bs mohutn\u00E9 stromy se st\u0159\u00EDdav\u00FDmi jednoduch\u00FDmi listy a p\u011Bti\u010Detn\u00FDmi pravideln\u00FDmi kv\u011Bty. Plody jsou v\u011Bt\u0161inou charakteristicky k\u0159\u00EDdlat\u00E9. \u010Cele\u010F zahrnuje asi 680 druh\u016F v 17 rodech. Je\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Dvojk%C5%99%C3%ADdl%C3%A1%C4%8Dovit%C3%A9",
     "status": "ok"
   },
   {
@@ -796,6 +946,8 @@
     "nameLatin": "Ficus",
     "wikidataId": "Q59798",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sycomoros%20old.jpg",
+    "summary": "F\u00EDkovn\u00EDk (Ficus) je rod vy\u0161\u0161\u00EDch dvoud\u011Blo\u017En\u00FDch rostlin z \u010Deledi moru\u0161ovn\u00EDkovit\u00E9 (Moraceae). Zahrnuje asi 1000 druh\u016F a je roz\u0161\u00ED\u0159en v tropech a subtropech cel\u00E9ho sv\u011Bta. F\u00EDkovn\u00EDky jsou d\u0159eviny s jednoduch\u00FDmi listy a drobn\u00FDmi kv\u011Bty ve specializovan\u00E9m du\u017Enat\u00E9m kv\u011Btenstv\u00ED, z n\u011Bho\u017E se pak vyv\u00EDj\u00ED\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/F%C3%ADkovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -810,6 +962,8 @@
     "nameLatin": "Persea americana",
     "wikidataId": "Q37153",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Persea%20americana%20fruit%202.JPG",
+    "summary": "Hru\u0161kovec p\u0159elahodn\u00FD je statn\u00FD, st\u00E1lezelen\u00FD strom p\u011Bstovan\u00FD pro sv\u00E9 plody avok\u00E1da. Rod hru\u0161kovec je sou\u010D\u00E1sti \u010Deled\u011B vav\u0159\u00EDnovit\u00FDch, ve kter\u00E9 je jedin\u00FD vyu\u017E\u00EDvan\u00FDm pro plody. Poch\u00E1z\u00ED ze subtropick\u00FDch a tropick\u00FDch oblast\u00ED Nov\u00E9ho sv\u011Bta, odkud se pro obl\u00EDben\u00E9 ovoce dostal do vhodn\u00FDch tepl\u00FDch a vlhk\u00FDch\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Hru%C5%A1kovec_p%C5%99elahodn%C3%BD",
     "status": "ok"
   },
   {
@@ -818,6 +972,8 @@
     "nameLatin": "Cinchona",
     "wikidataId": "Q160090",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cinchona.pubescens01.jpg",
+    "summary": "Chinovn\u00EDk (Cinchona), d\u0159\u00EDve naz\u00FDvan\u00FD tak\u00E9 chininovn\u00EDk, je rod rostlin z \u010Deledi mo\u0159enovit\u00E9. Jsou to stromy nebo ke\u0159e s jednoduch\u00FDmi vst\u0159\u00EDcn\u00FDmi listy a p\u011Bti\u010Detn\u00FDmi kv\u011Bty v bohat\u00FDch vrcholov\u00FDch kv\u011Btenstv\u00EDch. Plodem je tobolka s mnoha semeny. Rod zahrnuje asi 24 druh\u016F a je roz\u0161\u00ED\u0159en v\u00FDhradn\u011B v tropick\u00E9\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Chinovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -838,6 +994,8 @@
     "nameLatin": "Acer saccharum",
     "wikidataId": "Q214733",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Acer%20saccharum.jpg",
+    "summary": "Javor cukrov\u00FD n\u011Bkdy t\u00E9\u017E javor cukrod\u00E1rn\u00FD, je listnat\u00FD opadav\u00FD strom z \u010Deledi m\u00FDdeln\u00EDkovit\u00E9. V zem\u00EDch sv\u00E9ho p\u016Fvodu je to nejvy\u0161\u0161\u00ED z javor\u016F, dor\u016Fst\u00E1 do v\u00FD\u0161ky 30\u201337 m. V ml\u00E1d\u00ED je jeho r\u016Fst pom\u011Brn\u011B pomal\u00FD, pot\u00E9 rychl\u00FD.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Javor_cukrov%C3%BD",
     "status": "ok"
   },
   {
@@ -853,6 +1011,8 @@
     "nameLatin": "Javor ml\u00E9\u010D",
     "wikidataId": "Q26790207",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pelh%C5%99imov%2C%20javor%20ml%C3%A9%C4%8D%201.jpg",
+    "summary": "Javor ml\u00E9\u010D v Pelh\u0159imov\u011B je pam\u00E1tn\u00FD strom, kter\u00FD roste v\u00A0Pelh\u0159imov\u011B v muld\u011B nad ulic\u00ED Rad\u011Bt\u00EDnsk\u00E1, asi 400 metr\u016F severn\u011B od historick\u00E9ho centra Pelh\u0159imova, u jihoz\u00E1padn\u00EDho okraje M\u011Bstsk\u00FDch sad\u016F, \u010D\u00EDslo parcely 3150/14.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Javor_ml%C3%A9%C4%8D_v_Pelh%C5%99imov%C4%9B",
     "status": "ok"
   },
   {
@@ -867,6 +1027,8 @@
     "nameLatin": "Sorbus aucuparia",
     "wikidataId": "Q146198",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rowan%20tree%2020081002b.jpg",
+    "summary": "Je\u0159\u00E1b pta\u010D\u00ED, zvan\u00FD t\u00E9\u017E je\u0159\u00E1b obecn\u00FD, je d\u0159evina z \u010Deledi r\u016F\u017Eovit\u00FDch, kter\u00E1 roste v p\u0159ev\u00E1\u017En\u00E9 \u010D\u00E1sti m\u00EDrn\u00E9ho teplotn\u00EDho p\u00E1su Eurasie.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_pta%C4%8D%C3%AD",
     "status": "ok"
   },
   {
@@ -875,6 +1037,8 @@
     "nameLatin": "Bertholletia excelsa",
     "wikidataId": "Q81671",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bertholletia%20excelsa.jpg",
+    "summary": "Juvie ztepil\u00E1 je vysok\u00FD strom z \u010Deledi hrne\u010Dn\u00EDkovit\u00E9, jedin\u00FD druh rodu juvie (Bertholletia). Roste v de\u0161tn\u00FDch prales\u00EDch Ji\u017En\u00ED Ameriky. Strom je v\u00FDznamn\u00FD pro sv\u00E1 semena \u2014 para o\u0159echy.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Juvie_ztepil%C3%A1",
     "status": "ok"
   },
   {
@@ -896,6 +1060,8 @@
     "nameLatin": "Hevea brasiliensis",
     "wikidataId": "Q156538",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hevea%20brasiliensis%20-%20K%C3%B6hler%E2%80%93s%20Medizinal-Pflanzen-071.jpg",
+    "summary": "Kau\u010Dukovn\u00EDk brazilsk\u00FD, tak\u00E9 Par\u00E1 rubber tree, sharinga, seringueira, je tropick\u00FD strom \u010Deledi pry\u0161covit\u00E9, jeho\u017E latex je vyu\u017E\u00EDvan\u00FD jako zdroj p\u0159\u00EDrodn\u00EDho kau\u010Duku.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Kau%C4%8Dukovn%C3%ADk_brazilsk%C3%BD",
     "status": "ok"
   },
   {
@@ -915,6 +1081,8 @@
     "nameLatin": "Avicennia",
     "wikidataId": "Q132645",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Avicennia%20germinans.jpg",
+    "summary": "Kol\u00EDkovn\u00EDk (Avicennia) je rod slanomiln\u00FDch rostlin \u010Deledi paznehtn\u00EDkovit\u00E9.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Kol%C3%ADkovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -923,6 +1091,8 @@
     "nameLatin": "Rhizophora",
     "wikidataId": "Q131521",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhizophora%20mangle.jpg",
+    "summary": "Ko\u0159enovn\u00EDk (Rhizophora) je rod z\u00A0\u010Deled\u011B ko\u0159enovn\u00EDkovit\u00FDch s\u00A0pantropick\u00FDm roz\u0161\u00ED\u0159en\u00EDm po cel\u00E9m sv\u011Bt\u011B. Zahrnuje slanomiln\u00E9 d\u0159eviny vytv\u00E1\u0159ej\u00EDc\u00ED t\u011B\u017Ece prostupn\u00E9 porosty \u2013 mangrovy v\u00A0p\u0159\u00EDlivov\u00FDch lagun\u00E1ch, pob\u0159e\u017En\u00EDch mo\u010D\u00E1lech a \u0161irok\u00FDch \u0159\u00ED\u010Dn\u00EDch delt\u00E1ch s\u00A0brakickou vodou. Nejv\u011Bt\u0161\u00ED po\u010Det ko\u0159enovn\u00EDk\u016F\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ko%C5%99enovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -931,6 +1101,8 @@
     "nameLatin": "Anacardium occidentale",
     "wikidataId": "Q34007",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cashew%20apples.jpg",
+    "summary": "Ledvinovn\u00EDk z\u00E1padn\u00ED je a\u017E 12\u00A0metr\u016F vysok\u00FD tropick\u00FD strom z\u00A0\u010Deledi ledvinovn\u00EDkovit\u00E9, poskytuj\u00EDc\u00ED jedl\u00E9 na\u017Eky, zn\u00E1m\u00E9 pod tr\u017En\u00EDm n\u00E1zvem o\u0159echy ke\u0161u. Tyto na\u017Eky se nach\u00E1zej\u00ED v\u00A0neprav\u00E9m plodu, kter\u00E9mu se \u0159\u00EDk\u00E1 \u201Eke\u0161u jablko\u201C. Osemen\u00ED obsahuje velk\u00E9 mno\u017Estv\u00ED kardolu, co\u017E je smolnat\u00FD olej, kter\u00FD p\u0159i\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ledvinovn%C3%ADk_z%C3%A1padn%C3%AD",
     "status": "ok"
   },
   {
@@ -939,6 +1111,8 @@
     "nameLatin": "L\u00EDpa",
     "wikidataId": "Q164476",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%ADpa%203.jpg",
+    "summary": "L\u00EDpa je obec v okrese Havl\u00ED\u010Dk\u016Fv Brod v\u00A0Kraji Vyso\u010Dina. Le\u017E\u00ED zhruba \u0161est kilometr\u016F jihoz\u00E1padn\u011B od Havl\u00ED\u010Dkova Brodu. \u017Dije zde p\u0159ibli\u017En\u011B 1\u00A0200 obyvatel.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/L%C3%ADpa_(okres_Havl%C3%AD%C4%8Dk%C5%AFv_Brod)",
     "status": "ok"
   },
   {
@@ -947,6 +1121,8 @@
     "nameLatin": "Corylus",
     "wikidataId": "Q145889",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corylus%20avellana%200001.JPG",
+    "summary": "L\u00EDska (Corylus) je rod d\u0159\u00EDve pat\u0159\u00EDc\u00ED do \u010Deledi l\u00EDskovit\u00FDch, podle nov\u00E9ho taxonomick\u00E9ho syst\u00E9mu APG III byla tato \u010Dele\u010F zru\u0161ena a rod l\u00EDska byl p\u0159e\u0159azen do \u010Deledi b\u0159\u00EDzovit\u00FDch (Betulaceae) kde n\u00E1le\u017E\u00ED k\u00A0pod\u010Deledi l\u00EDskov\u00E9 (Coryloideae). L\u00EDsky rostou v\u00A0severn\u00EDm m\u00EDrn\u00E9m p\u00E1smu. L\u00EDsky jsou pom\u011Brn\u011B rychle\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/L%C3%ADska",
     "status": "ok"
   },
   {
@@ -955,6 +1131,8 @@
     "nameLatin": "Daphne cneorum",
     "wikidataId": "Q158141",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Daphne%20cneorum.JPG",
+    "summary": "L\u00FDkovec vonn\u00FD je n\u00EDzk\u00FD, v\u017Edyzelen\u00FD ke\u0159 vysok\u00FD od 10 do 30 cm s m\u011Blce sahaj\u00EDc\u00EDmi ko\u0159eny. Je jedn\u00EDm ze dvou druh\u016F rodu l\u00FDkovec, kter\u00E9 v \u010Desk\u00E9 p\u0159\u00EDrod\u011B rostou. P\u0159esto\u017Ee je p\u016Fvodn\u00ED druh, jeho po\u010Detn\u00ED stavy se zde rychle sni\u017Euj\u00ED a je pova\u017Eov\u00E1n za kriticky ohro\u017Een\u00FD druh.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/L%C3%BDkovec_vonn%C3%BD",
     "status": "ok"
   },
   {
@@ -971,6 +1149,8 @@
     "nameLatin": "Mangifera",
     "wikidataId": "Q161807",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Starr%20071024-0216%20Mangifera%20indica.jpg",
+    "summary": "Mangovn\u00EDk (Mangifera) je rod rostlin z \u010Deledi ledvinovn\u00EDkovit\u00E9. Jsou to robustn\u00ED st\u00E1lezelen\u00E9 stromy s jednoduch\u00FDmi celokrajn\u00FDmi listy a drobn\u00FDmi, \u010Dty\u0159 nebo p\u011Bti\u010Detn\u00FDmi kv\u011Bty uspo\u0159\u00E1dan\u00FDmi v latovit\u00FDch kv\u011Btenstv\u00EDch.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Mangovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -979,6 +1159,8 @@
     "nameLatin": "Punica granatum",
     "wikidataId": "Q13188",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Punica%20granatum%20004.JPG",
+    "summary": "Marhan\u00EDk gran\u00E1tov\u00FD, \u010Desky t\u00E9\u017E gran\u00E1tovn\u00EDk obecn\u00FD, je men\u0161\u00ED strom rostouc\u00ED hlavn\u011B ve St\u0159edomo\u0159\u00ED. Rostlina m\u00E1 v\u00FDrazn\u00E9 \u010Derven\u00E9 kv\u011Bty. Plodem marhan\u00EDku obecn\u00E9ho je gran\u00E1tov\u00E9 jablko.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Marhan%C3%ADk_gran%C3%A1tov%C3%BD",
     "status": "ok"
   },
   {
@@ -994,6 +1176,8 @@
     "nameLatin": "Nerium oleander",
     "wikidataId": "Q155833",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nerium%20oleander%20flowers%20leaves.jpg",
+    "summary": "Oleandr obecn\u00FD je druh rostliny z \u010Deledi toje\u0161\u0165ovit\u00E9 a jedin\u00FD z\u00E1stupce rodu oleandr (Nerium). Je to ke\u0159 a\u017E mal\u00FD strom s tmav\u011B zelen\u00FDmi, \u00FAzk\u00FDmi listy a n\u00E1padn\u00FDmi vonn\u00FDmi kv\u011Bty r\u016Fzn\u00FDch barev. Plodem je souplod\u00ED dvou m\u011Bch\u00FD\u0159k\u016F. Druh je roz\u0161\u00ED\u0159en od St\u0159edomo\u0159\u00ED po ji\u017En\u00ED \u010C\u00EDnu a zdom\u00E1cn\u011Bl i v jin\u00FDch\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Oleandr_obecn%C3%BD",
     "status": "ok"
   },
   {
@@ -1014,6 +1198,8 @@
     "nameLatin": "Rubus chamaemorus",
     "wikidataId": "Q160092",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hjortron.jpg",
+    "summary": "Ostru\u017Ein\u00EDk moru\u0161ka je mal\u00E1 vytrval\u00E1 listnat\u00E1 opadav\u00E1 bylina pat\u0159\u00EDc\u00ED do skupiny ostru\u017Ein\u00EDk\u016F, kter\u00E1 m\u00E1 jedl\u00E9 \u017Elutooran\u017Eov\u00E9 a\u017E na\u010Dervenal\u00E9 plody. Dor\u016Fst\u00E1 pouze n\u00EDzk\u00E9 v\u00FD\u0161ky pohybuj\u00EDc\u00ED se mezi 5 a\u017E 25 centimetr\u016F a oproti zn\u00E1m\u011Bj\u0161\u00EDm z\u00E1stupc\u016Fm skupiny ostru\u017En\u00EDk\u016F nem\u00E1 trny. V seversk\u00FDch podm\u00EDnk\u00E1ch se jedn\u00E1\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Ostru%C5%BEin%C3%ADk_moru%C5%A1ka",
     "status": "ok"
   },
   {
@@ -1034,6 +1220,8 @@
     "nameLatin": "Paulownia tomentosa",
     "wikidataId": "Q157393",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paulownia%20tomentosa%20JPG2a.jpg",
+    "summary": "Pavlovnie plstnat\u00E1, \u010Desky t\u00E9\u017E paulovnie plstnat\u00E1, je strom z\u00A0\u010Deledi pavlovniovit\u00E9 (Paulowniaceae). Je zn\u00E1ma t\u00E9\u017E jako \u010D\u00EDnsk\u00FD c\u00EDsa\u0159sk\u00FD strom. Je to d\u0159evina s\u00A0jednoduch\u00FDmi velk\u00FDmi \u0159ap\u00EDkat\u00FDmi listy a n\u00E1padn\u00FDmi modrofialov\u00FDmi zvonkovit\u00FDmi kv\u011Bty. Poch\u00E1z\u00ED z\u00A0jihov\u00FDchodn\u00ED \u010C\u00EDny. V\u00A0\u010Cesk\u00E9 republice je\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pavlovnie_plstnat%C3%A1",
     "status": "ok"
   },
   {
@@ -1047,6 +1235,8 @@
     "nameLatin": "Piper",
     "wikidataId": "Q159536",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Piper%20magnificum0.jpg",
+    "summary": "Pep\u0159ovn\u00EDk (Piper) p\u0159edstavuje jeden z druhov\u011B nejbohat\u0161\u00EDch rod\u016F v\u00A0cel\u00E9 rostlinn\u00E9 \u0159\u00ED\u0161i a hospod\u00E1\u0159sky i ekologicky v\u00FDznamn\u00FD rod v \u010Deledi Piperaceae. Sest\u00E1v\u00E1 z 1000 a\u017E 2000 druh\u016F bylin, ke\u0159\u016F, v\u00FDjime\u010Dn\u011B i strom\u016F. Listy jsou st\u0159\u00EDdav\u00E9, jednoduch\u00E9, celokrajn\u00E9, n\u011Bkdy trojlalo\u010Dn\u00E9, oby\u010Dejn\u011B s palisty. Kv\u011Bty\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pep%C5%99ovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -1068,6 +1258,8 @@
     "nameLatin": "Ceratonia",
     "wikidataId": "Q159376",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Illustration%20Ceratonia%20siliqua0.jpg",
+    "summary": "Rohovn\u00EDk (Ceratonia) je rod rostlin z \u010Deledi bobovit\u00E9. Rohovn\u00EDky jsou nevelk\u00E9 stromy se zpe\u0159en\u00FDmi leskl\u00FDmi listy a drobn\u00FDmi kv\u011Bty bez koruny. Plody rohovn\u00EDku obecn\u00E9ho, p\u011Bstovan\u00E9ho zejm\u00E9na ve St\u0159edomo\u0159\u00ED, jsou zn\u00E1my jako svatoj\u00E1nsk\u00FD chl\u00E9b nebo karob.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Rohovn%C3%ADk",
     "status": "ok"
   },
   {
@@ -1076,6 +1268,8 @@
     "nameLatin": "Calamus rotang",
     "wikidataId": "Q416369",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Calamus%20rotang%20Ypey33.jpg",
+    "summary": "Rotan r\u00E1kosov\u00FD je li\u00E1na rostouc\u00ED v prales\u00EDch jihov\u00FDchodn\u00ED Asie. Jde o pop\u00EDnavou rostlinu se stonkem o s\u00EDle od jednoho do sedmi centimetr\u016F, jej\u00ED\u017E \u0161lahouny dosahuj\u00ED d\u00E9lky a\u017E p\u0159es dv\u011B st\u011B metr\u016F. D\u0159evo je velmi lehk\u00E9 a ohebn\u00E9, po napa\u0159en\u00ED a impregnov\u00E1n\u00ED v oleji se z n\u011Bj pletou ko\u0161e nebo n\u00E1bytek,\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Rotan_r%C3%A1kosov%C3%BD",
     "status": "ok"
   },
   {
@@ -1084,6 +1278,8 @@
     "nameLatin": "Rosa canina",
     "wikidataId": "Q146066",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Divlja%20ruza%20cvijet%20270508.jpg",
+    "summary": "R\u016F\u017Ee \u0161\u00EDpkov\u00E1 je vytrval\u00E1, opadav\u00E1, ke\u0159ovit\u00E1, plan\u011B rostouc\u00ED rostlina, kter\u00E1 samovoln\u011B vytv\u00E1\u0159\u00ED \u0161iroce rozko\u0161at\u011Bn\u00FD, ostnit\u00FD ke\u0159 dosahuj\u00EDc\u00ED bez opory do v\u00FD\u0161ky a\u017E t\u0159\u00ED metr\u016F. V kv\u011Btnu a \u010Dervnu kvete r\u016F\u017Eov\u00FDmi nebo b\u00EDl\u00FDmi vo\u0148av\u00FDmi kv\u011Bty, z\u00A0kter\u00FDch se po opylen\u00ED vyvinou v\u00A0z\u00E1\u0159\u00ED a \u0159\u00EDjnu jedl\u00E9 \u0161\u00EDpky. Je to\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/R%C5%AF%C5%BEe_%C5%A1%C3%ADpkov%C3%A1",
     "status": "ok"
   },
   {
@@ -1092,6 +1288,8 @@
     "nameLatin": "Magnolia",
     "wikidataId": "Q157017",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnolia%20wieseneri.jpg",
+    "summary": "\u0160\u00E1cholan (Magnolia), \u010Desky tak\u00E9 magnolie \u010Di magn\u00F3lie, je rozs\u00E1hl\u00FD rod s asi 210 druhy rostlin z \u010Deledi \u0161\u00E1cholanovit\u00E9 (Magnoliaceae). Rod je latinsky pojmenov\u00E1n po francouzsk\u00E9m botanikovi Pierre Magnolovi.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/%C5%A0%C3%A1cholan",
     "status": "ok"
   },
   {
@@ -1100,6 +1298,8 @@
     "nameLatin": "Magnolia",
     "wikidataId": "Q157017",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Magnolia%20wieseneri.jpg",
+    "summary": "\u0160\u00E1cholan (Magnolia), \u010Desky tak\u00E9 magnolie \u010Di magn\u00F3lie, je rozs\u00E1hl\u00FD rod s asi 210 druhy rostlin z \u010Deledi \u0161\u00E1cholanovit\u00E9 (Magnoliaceae). Rod je latinsky pojmenov\u00E1n po francouzsk\u00E9m botanikovi Pierre Magnolovi.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/%C5%A0%C3%A1cholan",
     "status": "ok"
   },
   {
@@ -1108,6 +1308,8 @@
     "nameLatin": "Populus tremula",
     "wikidataId": "Q146110",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ospeholt%20i%20Hurdal.JPG",
+    "summary": "Topol osika neboli osika obecn\u00E1, star\u0161\u00EDm pravopisem osyka, je strom nebo ke\u0159 z\u00A0\u010Deledi vrbovit\u00FDch, dor\u016Fstaj\u00EDc\u00ED v\u00FD\u0161ky do 20\u00A0m, s\u00A0\u0161iroce rozv\u011Btvenou korunou. K\u016Fra je \u0161ed\u00E1 a\u00A0hladk\u00E1, pozd\u011Bji tmav\u0161\u00ED a\u00A0v\u00A0b\u00E1zi zbr\u00E1zd\u011Bn\u00E1. P\u016Fvodem z\u00A0Eurasie, roste v\u00A0les\u00EDch na chud\u00E9 p\u016Fd\u011B, je slunn\u00FDm typem a\u00A0najdeme ho proto\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Topol_osika",
     "status": "ok"
   },
   {
@@ -1129,6 +1331,8 @@
     "nameLatin": "Laurus nobilis",
     "wikidataId": "Q26006",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Laurier.jpg",
+    "summary": "Vav\u0159\u00EDn vzne\u0161en\u00FD, alternativn\u011B t\u00E9\u017E vav\u0159\u00EDn u\u0161lechtil\u00FD, obvykle zvan\u00FD jen vav\u0159\u00EDn, je statn\u00FD strom z \u010Deledi vav\u0159\u00EDnovit\u00FDch (Lauraceae). Od starov\u011Bku je zn\u00E1m jako symbol v\u00EDt\u011Bzstv\u00ED.",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Vav%C5%99%C3%ADn_vzne%C5%A1en%C3%BD",
     "status": "ok"
   },
   {
@@ -1142,6 +1346,8 @@
     "nameLatin": "Vaccinium uliginosum",
     "wikidataId": "Q146967",
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vaccinium%20uliginosum%20fruit.jpg",
+    "summary": "Vlochyn\u011B bahenn\u00ED, naz\u00FDvan\u00E1 t\u00E9\u017E bor\u016Fvka ba\u017Einn\u00E1, brusnice vlochyn\u011B, je rostlina z\u00A0\u010Deledi v\u0159esovcovit\u00FDch, rodu brusnice (Vaccinium). Jako ostatn\u00ED brusnice roste v\u00A0kysel\u00FDch, na \u017Eiviny chud\u00FDch p\u016Fd\u00E1ch, zvl\u00E1\u0161t\u011B v\u00A0ba\u017Ein\u00E1ch a ra\u0161elini\u0161t\u00EDch v\u00A0arktick\u00E9m a chladn\u00FDch \u010D\u00E1stech m\u00EDrn\u00E9ho p\u00E1sma severn\u00ED polokoule,\u2026",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Vlochyn%C4%9B_bahenn%C3%AD",
     "status": "ok"
   },
   {
