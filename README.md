@@ -113,6 +113,28 @@ Dropdown umožňuje procházet pouze jednu kategorii.
 
 ---
 
+## GitHub Pages
+
+Aplikace je nasazena automaticky při každém push do větve `main`.
+
+### Jak zapnout
+
+1. Jdi do **Settings → Pages** repozitáře na GitHubu.
+2. Nastav **Source** na **GitHub Actions**.
+3. Push do `main` spustí workflow `.github/workflows/deploy.yml`.
+
+### URL aplikace
+
+Po úspěšném nasazení bude aplikace dostupná na:
+
+```
+https://<username>.github.io/<repository>/
+```
+
+> `dataset.json` musí být součástí složky `frontend/` a commitnutý do repozitáře.
+
+---
+
 ## Screenshot
 
 ![Flashcard mode](docs/screenshot-flashcard.png)
